@@ -1,0 +1,43 @@
+[1] United Nations Statistics Division. Global SDG Indicators Database. Archived releases, 2019–2026 [Data set]. https://unstats.un.org/sdgs/indicators/database/archive
+
+[2] United Nations Statistics Division. SDG indicator 8.1.1. Annual growth rate of real GDP per capita [Metadata]. https://unstats.un.org/sdgs/metadata/files/Metadata-08-01-01.pdf
+
+[3] International Labour Organization. SDG indicator 8.2.1. Annual growth rate of real GDP per employed person [Metadata]. https://unstats.un.org/sdgs/metadata/files/Metadata-08-02-01.pdf
+
+[4] United Nations Statistics Division. Standard country or area codes for statistical use (M49) [Classification]. https://unstats.un.org/unsd/methodology/m49/overview/
+
+[5] Croushore, D., & Stark, T. (2001). A real-time data set for macroeconomists. Journal of Econometrics, 105(1), 111–130. https://doi.org/10.1016/S0304-4076(01)00072-0
+
+[6] Northcutt, C. G., Athalye, A., & Mueller, J. (2021). Pervasive label errors in test sets destabilize machine learning benchmarks. Proceedings of the Neural Information Processing Systems Track on Datasets and Benchmarks, 1. https://arxiv.org/abs/2103.14749
+
+[7] Alzhrani, K. M. (2026). Decision reliability profiles for auditing targeted case-removal sensitivity in AI model comparisons under additive metrics. Algorithms, 19(8), 676. https://doi.org/10.3390/a19080676
+
+[8] Bailis, P., Fekete, A., Franklin, M. J., Ghodsi, A., Hellerstein, J. M., & Stoica, I. (2014). Coordination avoidance in database systems. Proceedings of the VLDB Endowment, 8(3), 185–196. https://doi.org/10.14778/2735508.2735509
+Extended version cited in the note — https://arxiv.org/abs/1402.2237
+
+[9] Li, P., Tu, X., Zhang, Z., & Cao, Y. (2026). Partial interval multicover: Approximation and complexity. Theoretical Computer Science, 1075, 115958. https://doi.org/10.1016/j.tcs.2026.115958
+
+[10] LeetCode. Problem 3362. Zero array transformation III [Programming problem]. https://leetcode.com/problems/zero-array-transformation-iii/
+
+[11] Kuang, Y. (2026). Predictive uncertainty with revised economic data (Version 3) [Preprint]. arXiv. https://arxiv.org/abs/2607.05882v3
+
+[12] Pfarrhofer, M. (2024). Forecasts with Bayesian vector autoregressions under real time conditions. Journal of Forecasting, 43(3), 771–801. https://doi.org/10.1002/for.3055
+
+[13] World Bank. World Development Indicators. Archived Excel releases, 2013–2022 [Data set]. https://datatopics.worldbank.org/world-development-indicators/wdi-archives.html
+
+[14] Gapminder. (2018). SDG indicators (Version 0.0.1) [Data set]. Open Numbers. Snapshot of the UNSD API, commit 1f639e8b. https://github.com/open-numbers/ddf--unstats--sdg_indicators/tree/1f639e8bdd7250536f6ce57aa03579fd660f0604
+
+[15] Tan, L., & Clarke, C. L. A. (2015). A family of rank similarity measures based on maximized effectiveness difference. IEEE Transactions on Knowledge and Data Engineering, 27(11), 2865–2877. https://doi.org/10.1109/TKDE.2015.2448541
+Preprint cited in the note — https://arxiv.org/abs/1408.3587
+
+[16] Carterette, B., Allan, J., & Sitaraman, R. K. (2006). Minimal test collections for retrieval evaluation. Proceedings of the 29th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval, 268–275. https://doi.org/10.1145/1148170.1148219
+
+[17] Karger, D., & Demaine, E. (2003). Network flows. Lecture 6, 6.854 Advanced Algorithms [Lecture notes by A. Andoni, edited by S. Mustin, 2006]. Massachusetts Institute of Technology. https://courses.csail.mit.edu/6.854/18/Scribe/s6-maxflow/s6-maxflow.html
+
+[18] Cerny, P., Foster, N., Jagnik, N., & McClurg, J. (2016). Optimal consistent network updates in polynomial time [Preprint]. arXiv. https://arxiv.org/abs/1607.05159
+
+[19] Parter, M., & Yogev, E. (2019). Optimal short cycle decomposition in almost linear time. 46th International Colloquium on Automata, Languages, and Programming (ICALP 2019), LIPIcs, 132, Article 89. https://doi.org/10.4230/LIPIcs.ICALP.2019.89
+
+[20] Knierim, C., Larcher, M., Martinsson, A., & Noever, A. (2019). Long cycles, heavy cycles and cycle decompositions in digraphs [Preprint]. arXiv. https://arxiv.org/abs/1911.07778
+
+[21] Sadeeq, H. T., Haji, L. M., Taher, S. S., Mohammed, A. J., Hussein, N. M. S., & Ahmed, O. M. (2026). Data-vintage leakage in machine learning: Real-time evaluation of forecasting models trained on revised official statistics. Information, 17(12), 1295. https://doi.org/10.3390/info17121295

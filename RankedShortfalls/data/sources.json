@@ -1,0 +1,74 @@
+{
+  "countries": {
+    "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+    "response_sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": "400",
+      "total": 296
+    }
+  },
+  "w0": {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SI.DST.FRST.20?format=json&date=2015:2024&per_page=20000&source=2",
+    "response_sha256": "02ec1d55527b10dabaee39432e61429556a0a9fb673c5fbc1197c45ead37a9f5",
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": 20000,
+      "total": 2660,
+      "sourceid": "2",
+      "lastupdated": "2026-12-16"
+    }
+  },
+  "w1": {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SI.DST.02ND.20?format=json&date=2015:2024&per_page=20000&source=2",
+    "response_sha256": "fe069ccb41371bf757959041a445add54d3d970941dbd1f6a7e8de00309426ac",
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": 20000,
+      "total": 2660,
+      "sourceid": "2",
+      "lastupdated": "2026-12-16"
+    }
+  },
+  "w2": {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SI.DST.03RD.20?format=json&date=2015:2024&per_page=20000&source=2",
+    "response_sha256": "044abeef1ff824cadbc5d90abac5f0ce2b39f732af30e4a22cf54906058a7992",
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": 20000,
+      "total": 2660,
+      "sourceid": "2",
+      "lastupdated": "2026-12-16"
+    }
+  },
+  "w3": {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SI.DST.04TH.20?format=json&date=2015:2024&per_page=20000&source=2",
+    "response_sha256": "57e1de4a735943cdc91079671c0e8e873d5217c6059799803d1c279fc4ffc1ca",
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": 20000,
+      "total": 2660,
+      "sourceid": "2",
+      "lastupdated": "2026-12-16"
+    }
+  },
+  "w4": {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/SI.DST.05TH.20?format=json&date=2015:2024&per_page=20000&source=2",
+    "response_sha256": "e4b44d542db198f06c8932f5bfcd9759be4721752d40ffe849227e73d8faa542",
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": 20000,
+      "total": 2660,
+      "sourceid": "2",
+      "lastupdated": "2026-12-16"
+    }
+  },
+  "complete_rows": 729,
+  "incomplete_rows_among_nonempty": 0
+}

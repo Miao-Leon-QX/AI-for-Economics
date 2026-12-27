@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GDP revisions · Interactive figure</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#172f3f;font:16px/1.53 system-ui,sans-serif}main{width:min(1010px,92%);margin:30px auto 56px}header{display:flex;justify-content:space-between;color:#126b66;font-weight:700;padding-bottom:12px;border-bottom:2px solid #1c5d60;font-size:12px;letter-spacing:1.4px}h1{font:500 clamp(32px,5vw,52px)/1.1 Georgia;margin:26px 0 12px;letter-spacing:-1px}p{margin:8px 0 16px}h2{font-size:19px;margin:0 0 12px}button,select,input{font:inherit;accent-color:#126b66}button,select{background:white;color:#173747;border:1px solid #bbcaca;padding:8px 10px;border-radius:5px;cursor:pointer}button:hover{background:#e3efed}button.dark{background:#126b66;color:white;border-color:#126b66}button:disabled{opacity:.4;cursor:auto}select{display:block;width:100%;margin-top:5px}section{margin-top:20px;background:white;border:1px solid #dce2df;padding:22px;border-radius:10px}.grid{display:grid;grid-template-columns:1.4fr .7fr 1fr 1.45fr;gap:16px}label,small,.meta{font-size:13px;color:#49606a}label{font-weight:650}input{width:100%;margin:8px 0}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}.line{padding:12px 0;border-bottom:1px solid #d9e3e3}b{color:#0e7069}.neg{color:#b24832}.chips{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}.chips button{font-family:ui-monospace,monospace;font-size:14px;padding:6px 9px}.chips button[aria-pressed=true]{background:#1b4051;color:white}.score{font:36px Georgia;color:#14384b}.series{display:flex;justify-content:space-evenly;gap:6px;margin:15px 0}.series div{flex:1;text-align:center;background:#f3f6f6;padding:10px 3px;border-radius:4px}.series span{display:block;font:28px Georgia;color:#0e7069}.series span.neg{color:#b24832}#policy{border-left:4px solid #1b716c;padding-left:16px}footer{margin-top:20px;color:#516b75;font-size:13px}a{color:#126b66}@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}.pair{grid-template-columns:1fr;gap:0}header{letter-spacing:.5px}section{padding:15px}main{margin-top:16px}}
+</style>
+<main>
+<header><span>VINTAGE GUARD &nbsp; / &nbsp; INTERACTIVE FIGURE</span><span>UN SDG 8</span></header>
+<h1>Can a GDP revision change the winner?</h1>
+<p>Compare two fixed lists of economies at risk of negative growth. Each hit is an economy with a reported decline. Switch individual labels to see what a partial refresh could do.</p>
+<div class="row"><button id="ex1">Example 1 · Partial refresh</button><button id="ex2">Example 2 · Historical reversal</button><button id="ex3">Example 3 · Linked rows</button></div>
+<section>
+<label>Study design<select id="design" style="width:100%"><option value="forecast">2014–2023 · World Bank → UN</option><option value="nowcast">2018–2023 · SDG in target year</option><option value="" selected>2020–2023 · UN forecasts</option></select></label>
+<p id="protocol" style="font-size:14px"></p>
+<div class="grid">
+<label>Real GDP growth<select id="series"><option value="capita">Per capita</option><option value="worker">Per worker</option></select></label>
+<label>Target year<select id="year"><option>2020</option><option selected>2021</option><option>2022</option><option>2023</option></select></label>
+<label>Release years<select id="releases"></select></label><label>Model A / Model B<select id="models"></select></label>
+</div>
+<div class="line"><label>Areas screened by each model &nbsp; <b id="size"></b><input id="k" type="range" min="1" max="209" value="22"></label></div>
+<div class="pair">
+<div><h2 style="margin-top:18px">Published data</h2><small>Hit difference · A minus B, by release year</small><div id="path" class="series"></div><div id="endpoints"></div></div>
+<div><h2 style="margin-top:18px">Simulated mixed data</h2><small id="label"></small><div id="current" class="score"></div><p id="bounds"></p></div>
+</div></section>
+<section><h2>Choose which rows to update</h2>
+<small>Each button shows an area and its effect on A minus B. Selected rows use the later release. Rows with no effect at this capacity are omitted.</small>
+<div id="chips" class="chips"></div><div class="row"><button id="old">All old</button><button class="dark" id="worst">Worst for initial leader</button><button id="new">All new</button></div>
+<div id="policy" style="margin-top:20px"></div></section>
+<footer>Archive snapshots from the <a href="https://unstats.un.org/sdgs/indicators/database/archive">UN Global SDG Indicators Database</a>. The ten-year forecasts use <a href="https://datatopics.worldbank.org/world-development-indicators/wdi-archives.html">World Bank WDI</a>. The 2018 target-year inputs use <a href="https://github.com/open-numbers/ddf--unstats--sdg_indicators/tree/1f639e8bdd7250536f6ce57aa03579fd660f0604">Gapminder’s SDG mirror</a>. The margins are our calculations. Mixed states are hypothetical. The plan applies to two specified releases and fixed ranks, with a single group updated together. An intervening release can contain other labels. See the research note for scope and assumptions.</footer>
+</main>
+<script>
+const db=__PANEL__;
+const $=id=>document.getElementById(id), names={forest:'Forest',logit:'Logit',mean5:'5-year mean',last:'Last value'}, all=Object.keys(names);
+for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)$('models').add(new Option(names[all[i]]+' / '+names[all[j]],all[i]+'-'+all[j]));
+let selected=new Set(),impact=[],data=[],init=0,prev=0,late=0,a,b,cap;
+const plus=x=>x>0?'+'+x:String(x), hit=(r,m,t)=>r[m]<=cap?r['y'+t]:0;
+function years(target){
+ let d=$('design').value,s=$('year');
+ s.innerHTML='';
+ let first=d==='forecast'?2014:d==='nowcast'?2018:2020;
+ for(let i=first;i<=2023;i++)s.add(new Option(i,i));
+ s.value=target>=first?target:first;
+ options()
+}
+function options(){
+ let t=+$('year').value,s=$('releases');s.innerHTML='';
+ let d=$('design').value,v=Math.max(2019,t+2);
+ $('protocol').textContent=d==='forecast'?'Forecast formed from WDI '+(t-1)+', inputs through '+(t-4)+'. '+(t<2017?'This early target has a longer scoring lag.':'The first score comes two years after the target.'):d==='nowcast'?'Target-year estimate from '+(t===2018?'a Gapminder mirror of the UN SDG series':'the UN SDG archive')+', inputs through '+(t-3)+'.':'Forecast formed from UN '+(t-1)+', inputs through '+(t-3)+'. Select any two available scoring releases.';
+ if(d)s.add(new Option(v+' → '+(v+1),v+'-'+(v+1)));
+ else for(let i=t+2;i<2026;i++)for(let j=i+1;j<=2026;j++)s.add(new Option(i+' → '+j,i+'-'+j));
+ update()
+}
+function update(){
+ const d=db[$('design').value+$('series').value],t=+$('year').value;
+ data=d.rows.filter(r=>r.target===t);[prev,late]=$('releases').value.split('-').map(Number);
+ [a,b]=$('models').value.split('-');$('k').max=data.length-1;cap=+$('k').value;
+ $('size').textContent=cap+' of '+data.length;
+ const hits=(m,v)=>data.reduce((s,r)=>s+hit(r,m,v),0),diff=v=>hits(a,v)-hits(b,v);
+ init=diff(prev);let end=diff(late),stable=init*end>0,sg=Math.sign(init);
+ let path='';for(let i=prev;i<=late;i++){let v=diff(i);path+='<div><small>'+i+'</small><span class="'+(v<0?'neg':'')+'">'+plus(v)+'</span></div>'}
+ $('path').innerHTML=path;$('endpoints').textContent='Hits (A / B) · '+prev+'   '+hits(a,prev)+' / '+hits(b,prev)+'   →   '+late+'   '+hits(a,late)+' / '+hits(b,late);
+ impact=data.map(r=>[r.iso3,(Number(r[a]<=cap)-Number(r[b]<=cap))*(r['y'+late]-r['y'+prev])]).filter(x=>x[1]);
+ let low=init-impact.filter(x=>x[1]<0).length,hi=low+impact.length;
+ $('bounds').textContent='Attainable A − B range is ['+plus(low)+', '+plus(hi)+']. '+(!stable?'Endpoints disagree or tie. No common strict winner.':(sg===1?low:-hi)<0?'A strict reversal is possible.':(sg===1?low:-hi)===0?'A tie is possible.':'The winner is stable under every mix.');
+ let group=d.plans[[t,prev,late,a,b].join('-')],size=group?group.split(' ').length:0;
+ $('policy').innerHTML='<b>Minimum joint update for this model pair · '+size+' rows</b><p>'+(group||'No grouping required.')+'</p><small>This group protects every capacity with the same strict winner at both endpoints. The simulation above leaves all rows independent. Capacities with ties or different winners at the endpoints are outside the guarantee.</small>';
+ $('worst').disabled=!init;selected.clear();draw()
+}
+function draw(){
+ let counts=[a,b].map(m=>data.reduce((s,r)=>s+hit(r,m,selected.has(r.iso3)?late:prev),0));
+ $('current').textContent=counts.join(' / ')+'   ('+plus(counts[0]-counts[1])+')';
+ $('label').textContent=names[a]+' / '+names[b]+' hits (A − B)';
+ $('chips').replaceChildren();
+ if(!impact.length)$('chips').textContent='No margin-changing rows at this capacity.';
+ for(let [x,h] of impact){let el=document.createElement('button');el.textContent=x+' '+plus(h);el.setAttribute('aria-pressed',selected.has(x));el.onclick=()=>{if(selected.has(x))selected.delete(x);else selected.add(x);draw()};$('chips').append(el)}
+}
+$('old').onclick=()=>{selected.clear();draw()};$('new').onclick=()=>{selected=new Set(data.map(r=>r.iso3));draw()};
+$('worst').onclick=()=>{selected=new Set(impact.filter(q=>q[1]*init<0).map(q=>q[0]));draw()};
+$('design').onchange=()=>years(+$('year').value);$('series').onchange=options;$('year').onchange=options;$('models').onchange=update;$('releases').onchange=update;$('k').oninput=update;
+function demo(t,z,m,k,d=''){$('design').value=d;years(t);$('series').value='capita';options();$('releases').value=z;$('models').value=m;$('k').value=k;update()}
+$('ex1').onclick=()=>demo(2021,'2023-2024','forest-logit',22);
+$('ex2').onclick=()=>demo(2020,'2022-2026','forest-mean5',40);
+$('ex3').onclick=()=>demo(2018,'2020-2021','forest-logit',127,'forecast');
+options();
+</script></html>

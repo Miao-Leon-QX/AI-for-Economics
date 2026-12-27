@@ -1,0 +1,2 @@
+All 729 lower constructions and upper countercertificates verified exactly.
+Each interval has width 1/1000000000000.

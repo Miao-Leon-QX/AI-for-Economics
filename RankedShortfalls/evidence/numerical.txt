@@ -1,0 +1,87 @@
+bounds.csv 2d60b73d17d1b96203b9da49f9bd6847c74567c3b58361c34d73ed213ec12352
+summary.json 69da792a2633bb0e6e089184735a5962339e7e73e3f5804c67ef181d2dc2eb26
+certificates.jsonl 84f7822aeca90ae137272d89eac60c9045a45d228795986033cd5388d08609ea
+{
+  "wdi": {
+    "economies": 151,
+    "rows": 729,
+    "year_counts": {
+      "2015": 87,
+      "2016": 83,
+      "2017": 78,
+      "2018": 93,
+      "2019": 78,
+      "2020": 70,
+      "2021": 81,
+      "2022": 73,
+      "2023": 60,
+      "2024": 26
+    },
+    "minimum": "0.547235600583",
+    "median": "0.558796132739",
+    "maximum": "0.572675327623",
+    "minimum_record": [
+      "CZE",
+      "2015"
+    ],
+    "maximum_record": [
+      "ZMB",
+      "2015"
+    ],
+    "rounding_all_lower": "0.542095211184",
+    "rounding_all_upper": "0.576989957823",
+    "rounding_median_lower": "0.554647818506",
+    "rounding_median_upper": "0.563095007417",
+    "exact_primal_dual_checks": 729
+  },
+  "engel": {
+    "n": 235,
+    "households_per_group": 47,
+    "means": [
+      "498.914940013574",
+      "689.060404198605",
+      "881.096902401445",
+      "1080.698304961119",
+      "1762.594668390851"
+    ],
+    "lambda_interval": [
+      "0.556936313677",
+      "0.556936313678"
+    ],
+    "groups": [
+      {
+        "group": 2,
+        "mean": "689.060404198605",
+        "shortfall": "23.672492232358",
+        "separate_cap": "95.543151390773",
+        "share_of_cap": "0.247767546787",
+        "population_cost": "42.763591283478",
+        "collapsed_cost": "38.029092837006",
+        "difference": "4.734498446472"
+      },
+      {
+        "group": 3,
+        "mean": "881.096902401445",
+        "shortfall": "19.292822127389",
+        "separate_cap": "97.872944138720",
+        "share_of_cap": "0.197121097124",
+        "population_cost": "118.702256543620",
+        "collapsed_cost": "114.843692118142",
+        "difference": "3.858564425478"
+      },
+      {
+        "group": 4,
+        "mean": "1080.698304961119",
+        "shortfall": "41.939149471660",
+        "separate_cap": "154.404782169977",
+        "share_of_cap": "0.271618203026",
+        "population_cost": "242.992363548279",
+        "collapsed_cost": "234.604533653947",
+        "difference": "8.387829894332"
+      }
+    ],
+    "cut_checks": 3
+  }
+}
+
+All selected numerical checks passed.

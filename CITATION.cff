@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite the individual studies and software versions used in your work."
+title: "AI for Economics"
+authors:
+  - family-names: Miao
+    given-names: Qixin
+    orcid: "https://orcid.org/0009-0003-8664-632X"
+repository-code: "https://github.com/Miao-Leon-QX/AI-for-Economics"
+abstract: "Research software on GDP revisions and partial identification of income shortfalls, with Python analyses and Lean 4 proofs."

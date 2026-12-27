@@ -1,0 +1,58 @@
+{
+  "retrieved": "2026-12-26",
+  "archive_index": "https://unstats.un.org/sdgs/indicators/database/archive",
+  "areas": "https://unstats.un.org/unsd/methodology/m49/overview/",
+  "area_hash": "e852495f697cd65ffa63cadc601b9d207f29f7647f6cd1cd1ac8192b48fc7bcd",
+  "archives": [
+    {
+      "year": 2019,
+      "url": "https://unstats.un.org/sdgs/indicators/database/archive/2019_Q3_AllData_After_20191003_CSV.zip",
+      "sha256": "a43fa09a556a1df20895b2c4547b1b3d652f27d78f958cf25259cf07b580b34f",
+      "bytes": 23788432
+    },
+    {
+      "year": 2020,
+      "url": "https://unstats.un.org/sdgs/indicators/database/archive/2020_Q4.1_AllData_After_20201225_CSV.zip",
+      "sha256": "8b9c55219f550ab79efb06bdbe1e2b70e34f5f1eb78f5ec1e16f59450e539d24",
+      "bytes": 31522563
+    },
+    {
+      "year": 2021,
+      "url": "https://unstats.un.org/sdgs/indicators/database/archive/2021_Q4.1_AllData_After_20211220_CSV.zip",
+      "sha256": "d5411cbc845afa7bb991ab8d06c4bee5dd1c07d9faf1927b004b5d21e5757bd3",
+      "bytes": 40870997
+    },
+    {
+      "year": 2022,
+      "url": "https://unstats.un.org/sdgs/indicators/database/archive/2022_Q4.1_AllData_After_20221216_CSV.zip",
+      "sha256": "d91c81a4d10f12ce93c88a9d47bf3a2c9c84db6f7825764f2a41cfd7033eaf2f",
+      "bytes": 50367755
+    },
+    {
+      "year": 2023,
+      "url": "https://unstats.un.org/sdgs/indicators/database/archive/2023_Q4.1_AllData_After_20231215_CSV.zip",
+      "sha256": "a53023d67cc4be99021f5a0005342929a2a791bbadd09a465e8d838c1b6af2ed",
+      "bytes": 59051955
+    },
+    {
+      "year": 2024,
+      "url": "https://unstats.un.org/sdgs/indicators/database/archive/2024_Q4.1_AllData_After_20241213_CSV.zip",
+      "sha256": "19ac53b1b6485fbe0ab75203a529c581f9225603b0834cb6848a5e6ec940d986",
+      "bytes": 57571070
+    },
+    {
+      "year": 2025,
+      "url": "https://unstats.un.org/sdgs/indicators/database/archive/2025_Q4.1_AllData_After_20251212_CSV.zip",
+      "sha256": "1623c2b43cd5e12fb20d5e48c9c500ad09ecb4e5c3c8f43d582b1fa72d06360c",
+      "bytes": 58435809
+    },
+    {
+      "year": 2026,
+      "url": "https://unstats.un.org/sdgs/indicators/database/archive/2026_Q4.1_AllData_After_20261215_CSV.zip",
+      "sha256": "17f07dc8e9148038aeb0b8f77ef953b8b2aa1c11d32df9d11de45b316cebca3d",
+      "bytes": 68437087
+    }
+  ],
+  "panel_hash": "7c322ca91526748e5efcfb6285eefdc10edb5d4929a6aa7e0217f2e115f7e5ba",
+  "worker_hash": "dbfcae0e7f0bd2d6bbb75466ccf99464e55ab9de5eddc9cfded546bb0b493948"
+}

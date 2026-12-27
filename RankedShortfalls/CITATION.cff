@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this study and the version of the software used."
+title: "Sharp Joint Bounds for Income Shortfalls from Ranked Group Means"
+type: software
+authors:
+  - family-names: Miao
+    given-names: Qixin
+    orcid: "https://orcid.org/0009-0003-8664-632X"
+version: "1.0.0"
+keywords:
+  - "partial identification"
+  - "income distribution"
+  - "grouped data"
+  - "income shortfall"
+  - "Lean 4"
+  - "formal verification"
+  - "Python"
+abstract: >-
+  Necessary and sufficient conditions for jointly attainable income shortfalls
+  across a finite chain of ranked groups, a stability inequality for unknown
+  boundaries and an exact threshold for three interior quintiles.

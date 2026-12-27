@@ -1,0 +1,385 @@
+design,series,target,old,new,a,b,rule,changed,eligible,largest_forced,largest_local,peak,excess,batches
+forecast,capita,2014,2019,2020,forest,logit,strict,6,160,2,2,2,0,SLB ZWE | AUT | ITA | PRI VUT
+forecast,capita,2014,2019,2020,forest,logit,ties,6,160,1,1,1,0,AUT | ITA | PRI | SLB | VUT | ZWE
+forecast,capita,2014,2019,2020,forest,mean5,strict,6,142,2,2,2,0,AUT VUT | ITA ZWE | PRI SLB
+forecast,capita,2014,2019,2020,forest,mean5,ties,6,142,1,1,1,0,AUT | ITA | PRI | SLB | VUT | ZWE
+forecast,capita,2014,2019,2020,forest,last,strict,6,114,1,1,1,0,AUT | ITA | PRI | SLB | VUT | ZWE
+forecast,capita,2014,2019,2020,forest,last,ties,6,114,1,1,1,0,AUT | ITA | PRI | SLB | VUT | ZWE
+forecast,capita,2014,2019,2020,logit,mean5,strict,6,133,6,6,6,0,AUT ITA PRI SLB VUT ZWE
+forecast,capita,2014,2019,2020,logit,mean5,ties,6,133,1,1,2,1,AUT ZWE | ITA | PRI | SLB VUT
+forecast,capita,2014,2019,2020,logit,last,strict,6,142,1,1,1,0,AUT | ITA | PRI | SLB | VUT | ZWE
+forecast,capita,2014,2019,2020,logit,last,ties,6,142,1,1,1,0,AUT | ITA | PRI | SLB | VUT | ZWE
+forecast,capita,2014,2019,2020,mean5,last,strict,6,106,2,2,2,0,AUT VUT | ITA ZWE | PRI SLB
+forecast,capita,2014,2019,2020,mean5,last,ties,6,106,1,1,1,0,AUT | ITA | PRI | SLB | VUT | ZWE
+forecast,capita,2015,2019,2020,forest,logit,strict,11,166,1,1,1,0,CAN | FIN | LBR | MDV | MHL | MRT | PRI | SLB | SWZ | TON | ZWE
+forecast,capita,2015,2019,2020,forest,logit,ties,11,166,1,1,1,0,CAN | FIN | LBR | MDV | MHL | MRT | PRI | SLB | SWZ | TON | ZWE
+forecast,capita,2015,2019,2020,forest,mean5,strict,11,144,1,2,2,0,MRT SWZ | FIN TON | CAN | LBR | MDV | MHL | PRI | SLB ZWE
+forecast,capita,2015,2019,2020,forest,mean5,ties,11,144,1,1,1,0,CAN | FIN | LBR | MDV | MHL | MRT | PRI | SLB | SWZ | TON | ZWE
+forecast,capita,2015,2019,2020,forest,last,strict,11,142,2,2,2,0,CAN MRT | FIN TON | LBR MDV | SLB ZWE | MHL | PRI SWZ
+forecast,capita,2015,2019,2020,forest,last,ties,11,142,1,1,1,0,CAN | FIN | LBR | MDV | MHL | MRT | PRI | SLB | SWZ | TON | ZWE
+forecast,capita,2015,2019,2020,logit,mean5,strict,11,125,2,2,2,0,LBR SLB | MHL SWZ | CAN MRT | FIN TON | MDV | PRI ZWE
+forecast,capita,2015,2019,2020,logit,mean5,ties,11,125,1,1,1,0,CAN | FIN | LBR | MDV | MHL | MRT | PRI | SLB | SWZ | TON | ZWE
+forecast,capita,2015,2019,2020,logit,last,strict,11,128,2,2,2,0,PRI SWZ | FIN TON | CAN | LBR | MDV | MHL | MRT | SLB ZWE
+forecast,capita,2015,2019,2020,logit,last,ties,11,128,1,1,1,0,CAN | FIN | LBR | MDV | MHL | MRT | PRI | SLB | SWZ | TON | ZWE
+forecast,capita,2015,2019,2020,mean5,last,strict,11,139,3,3,3,0,MRT PRI SWZ | LBR MDV SLB | FIN TON | CAN MHL ZWE
+forecast,capita,2015,2019,2020,mean5,last,ties,11,139,1,1,1,0,CAN | FIN | LBR | MDV | MHL | MRT | PRI | SLB | SWZ | TON | ZWE
+forecast,capita,2016,2019,2020,forest,logit,strict,10,120,1,2,2,0,ERI MRT | PRI SWZ | FJI PRT | MNG | PLW | RUS TUN
+forecast,capita,2016,2019,2020,forest,logit,ties,10,120,1,1,1,0,ERI | FJI | MNG | MRT | PLW | PRI | PRT | RUS | SWZ | TUN
+forecast,capita,2016,2019,2020,forest,mean5,strict,10,112,4,4,4,0,FJI MRT PLW RUS | MNG TUN | ERI PRI PRT SWZ
+forecast,capita,2016,2019,2020,forest,mean5,ties,10,112,1,1,2,1,ERI PLW | FJI PRI | MNG MRT | PRT | RUS | SWZ TUN
+forecast,capita,2016,2019,2020,forest,last,strict,10,144,1,2,2,0,MNG TUN | ERI | FJI PRT | MRT | PLW | PRI | RUS SWZ
+forecast,capita,2016,2019,2020,forest,last,ties,10,144,1,1,1,0,ERI | FJI | MNG | MRT | PLW | PRI | PRT | RUS | SWZ | TUN
+forecast,capita,2016,2019,2020,logit,mean5,strict,10,111,1,1,1,0,ERI | FJI | MNG | MRT | PLW | PRI | PRT | RUS | SWZ | TUN
+forecast,capita,2016,2019,2020,logit,mean5,ties,10,111,1,1,1,0,ERI | FJI | MNG | MRT | PLW | PRI | PRT | RUS | SWZ | TUN
+forecast,capita,2016,2019,2020,logit,last,strict,10,148,2,2,2,0,PRI PRT | MRT RUS | ERI | FJI | MNG | PLW | SWZ TUN
+forecast,capita,2016,2019,2020,logit,last,ties,10,148,1,1,1,0,ERI | FJI | MNG | MRT | PLW | PRI | PRT | RUS | SWZ | TUN
+forecast,capita,2016,2019,2020,mean5,last,strict,10,129,1,1,1,0,ERI | FJI | MNG | MRT | PLW | PRI | PRT | RUS | SWZ | TUN
+forecast,capita,2016,2019,2020,mean5,last,ties,10,129,1,1,1,0,ERI | FJI | MNG | MRT | PLW | PRI | PRT | RUS | SWZ | TUN
+forecast,capita,2017,2019,2020,forest,logit,strict,11,155,3,3,3,0,AFG COL SUR | BDI MDG | KNA ZAF | BHS | CHL LUX PRI
+forecast,capita,2017,2019,2020,forest,logit,ties,11,155,1,1,2,1,AFG | BDI MDG | BHS | CHL | COL SUR | KNA ZAF | LUX PRI
+forecast,capita,2017,2019,2020,forest,mean5,strict,11,154,2,2,2,0,COL SUR | KNA MDG | AFG | BDI ZAF | BHS | CHL | LUX PRI
+forecast,capita,2017,2019,2020,forest,mean5,ties,11,154,1,1,1,0,AFG | BDI | BHS | CHL | COL | KNA | LUX | MDG | PRI | SUR | ZAF
+forecast,capita,2017,2019,2020,forest,last,strict,11,108,2,2,2,0,AFG PRI | BDI MDG | CHL SUR | COL KNA | BHS | LUX ZAF
+forecast,capita,2017,2019,2020,forest,last,ties,11,108,1,1,2,1,AFG | BDI ZAF | BHS | CHL SUR | COL KNA | LUX | MDG PRI
+forecast,capita,2017,2019,2020,logit,mean5,strict,11,108,1,2,2,0,KNA MDG | AFG COL | BDI | BHS | CHL | LUX | PRI | SUR ZAF
+forecast,capita,2017,2019,2020,logit,mean5,ties,11,108,1,1,1,0,AFG | BDI | BHS | CHL | COL | KNA | LUX | MDG | PRI | SUR | ZAF
+forecast,capita,2017,2019,2020,logit,last,strict,11,144,2,3,3,0,AFG BDI PRI | CHL KNA ZAF | BHS | COL | LUX MDG SUR
+forecast,capita,2017,2019,2020,logit,last,ties,11,144,1,1,2,1,AFG | BDI KNA | BHS | CHL | COL | LUX | MDG | PRI | SUR ZAF
+forecast,capita,2017,2019,2020,mean5,last,strict,11,60,2,3,3,0,CHL KNA MDG | AFG PRI | BDI LUX ZAF | BHS COL SUR
+forecast,capita,2017,2019,2020,mean5,last,ties,11,60,1,1,2,1,AFG | KNA MDG | BDI LUX | BHS | CHL | COL | PRI | SUR ZAF
+forecast,capita,2018,2020,2021,forest,logit,strict,7,146,3,3,3,0,LSO NRU TLS | ARE | FSM MRT SDN
+forecast,capita,2018,2020,2021,forest,logit,ties,7,146,1,1,1,0,ARE | FSM | LSO | MRT | NRU | SDN | TLS
+forecast,capita,2018,2020,2021,forest,mean5,strict,7,101,2,2,2,0,LSO SDN | ARE | FSM | MRT | NRU TLS
+forecast,capita,2018,2020,2021,forest,mean5,ties,7,101,1,1,1,0,ARE | FSM | LSO | MRT | NRU | SDN | TLS
+forecast,capita,2018,2020,2021,forest,last,strict,7,131,1,1,1,0,ARE | FSM | LSO | MRT | NRU | SDN | TLS
+forecast,capita,2018,2020,2021,forest,last,ties,7,131,1,1,1,0,ARE | FSM | LSO | MRT | NRU | SDN | TLS
+forecast,capita,2018,2020,2021,logit,mean5,strict,7,137,1,1,1,0,ARE | FSM | LSO | MRT | NRU | SDN | TLS
+forecast,capita,2018,2020,2021,logit,mean5,ties,7,137,1,1,1,0,ARE | FSM | LSO | MRT | NRU | SDN | TLS
+forecast,capita,2018,2020,2021,logit,last,strict,7,98,2,2,2,0,LSO SDN | ARE | FSM | MRT | NRU TLS
+forecast,capita,2018,2020,2021,logit,last,ties,7,98,1,1,1,0,ARE | FSM | LSO | MRT | NRU | SDN | TLS
+forecast,capita,2018,2020,2021,mean5,last,strict,7,146,3,3,3,0,LSO SDN TLS | ARE | FSM MRT NRU
+forecast,capita,2018,2020,2021,mean5,last,ties,7,146,1,1,1,0,ARE | FSM | LSO | MRT | NRU | SDN | TLS
+forecast,capita,2019,2021,2022,forest,logit,strict,12,90,1,2,2,0,KIR LCA | BDI | BHS STP | BLZ | CUB | LBY | PAK | SGP | SUR TKM
+forecast,capita,2019,2021,2022,forest,logit,ties,12,90,1,1,1,0,BDI | BHS | BLZ | CUB | KIR | LBY | LCA | PAK | SGP | STP | SUR | TKM
+forecast,capita,2019,2021,2022,forest,mean5,strict,12,111,2,3,3,0,BHS BLZ STP | KIR SGP SUR | LBY LCA | BDI | CUB PAK TKM
+forecast,capita,2019,2021,2022,forest,mean5,ties,12,111,1,1,2,1,BDI | BHS | BLZ SUR | KIR STP | LBY SGP | CUB | LCA | PAK TKM
+forecast,capita,2019,2021,2022,forest,last,strict,12,148,2,3,3,0,BHS KIR LCA | LBY PAK | BDI | BLZ | CUB | SGP | STP SUR TKM
+forecast,capita,2019,2021,2022,forest,last,ties,12,148,1,1,2,1,BDI | BHS | LBY PAK | BLZ | CUB | KIR | LCA | SGP | STP | SUR TKM
+forecast,capita,2019,2021,2022,logit,mean5,strict,12,101,2,3,3,0,BHS BLZ SGP | BDI | CUB | KIR | LBY | LCA | PAK | STP SUR TKM
+forecast,capita,2019,2021,2022,logit,mean5,ties,12,101,1,1,1,0,BDI | BHS | BLZ | CUB | KIR | LBY | LCA | PAK | SGP | STP | SUR | TKM
+forecast,capita,2019,2021,2022,logit,last,strict,12,156,3,3,3,0,BDI LBY SUR | KIR TKM | BHS | BLZ | CUB | LCA | PAK SGP STP
+forecast,capita,2019,2021,2022,logit,last,ties,12,156,1,1,1,0,BDI | BHS | BLZ | CUB | KIR | LBY | LCA | PAK | SGP | STP | SUR | TKM
+forecast,capita,2019,2021,2022,mean5,last,strict,12,127,2,2,2,0,KIR TKM | LBY SUR | BDI | BHS | BLZ | CUB | LCA | PAK | SGP STP
+forecast,capita,2019,2021,2022,mean5,last,ties,12,127,1,1,1,0,BDI | BHS | BLZ | CUB | KIR | LBY | LCA | PAK | SGP | STP | SUR | TKM
+forecast,capita,2020,2022,2023,forest,logit,strict,5,103,1,1,1,0,BEN | CYM | MHL | NRU | TON
+forecast,capita,2020,2022,2023,forest,logit,ties,5,103,1,1,1,0,BEN | CYM | MHL | NRU | TON
+forecast,capita,2020,2022,2023,forest,mean5,strict,5,70,2,2,2,0,CYM MHL | BEN | NRU TON
+forecast,capita,2020,2022,2023,forest,mean5,ties,5,70,1,1,1,0,BEN | CYM | MHL | NRU | TON
+forecast,capita,2020,2022,2023,forest,last,strict,5,80,1,2,2,0,BEN CYM | MHL | NRU TON
+forecast,capita,2020,2022,2023,forest,last,ties,5,80,1,1,1,0,BEN | CYM | MHL | NRU | TON
+forecast,capita,2020,2022,2023,logit,mean5,strict,5,85,2,2,2,0,CYM NRU | BEN | MHL TON
+forecast,capita,2020,2022,2023,logit,mean5,ties,5,85,1,1,1,0,BEN | CYM | MHL | NRU | TON
+forecast,capita,2020,2022,2023,logit,last,strict,5,123,1,1,1,0,BEN | CYM | MHL | NRU | TON
+forecast,capita,2020,2022,2023,logit,last,ties,5,123,1,1,1,0,BEN | CYM | MHL | NRU | TON
+forecast,capita,2020,2022,2023,mean5,last,strict,5,98,2,2,2,0,BEN TON | CYM MHL | NRU
+forecast,capita,2020,2022,2023,mean5,last,ties,5,98,1,1,1,0,BEN | CYM | MHL | NRU | TON
+forecast,capita,2021,2023,2024,forest,logit,strict,8,140,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | MMR | MNG | TLS
+forecast,capita,2021,2023,2024,forest,logit,ties,8,140,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | MMR | MNG | TLS
+forecast,capita,2021,2023,2024,forest,mean5,strict,8,133,2,3,3,0,BTN GNQ LBR | BDI | IRQ | MMR MNG TLS
+forecast,capita,2021,2023,2024,forest,mean5,ties,8,133,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | MMR | MNG | TLS
+forecast,capita,2021,2023,2024,forest,last,strict,8,133,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | MMR | MNG | TLS
+forecast,capita,2021,2023,2024,forest,last,ties,8,133,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | MMR | MNG | TLS
+forecast,capita,2021,2023,2024,logit,mean5,strict,8,184,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | MMR | MNG | TLS
+forecast,capita,2021,2023,2024,logit,mean5,ties,8,184,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | MMR | MNG | TLS
+forecast,capita,2021,2023,2024,logit,last,strict,8,115,2,2,2,0,IRQ TLS | BDI | BTN | GNQ | LBR | MMR MNG
+forecast,capita,2021,2023,2024,logit,last,ties,8,115,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | MMR | MNG | TLS
+forecast,capita,2021,2023,2024,mean5,last,strict,8,162,2,2,2,0,IRQ TLS | BDI | BTN | GNQ | LBR | MMR MNG
+forecast,capita,2021,2023,2024,mean5,last,ties,8,162,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | MMR | MNG | TLS
+forecast,capita,2022,2024,2025,forest,logit,strict,7,156,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+forecast,capita,2022,2024,2025,forest,logit,ties,7,156,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+forecast,capita,2022,2024,2025,forest,mean5,strict,7,144,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+forecast,capita,2022,2024,2025,forest,mean5,ties,7,144,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+forecast,capita,2022,2024,2025,forest,last,strict,7,176,2,2,2,0,KIR SLB | LUX TUV | CAF | LBR TCA
+forecast,capita,2022,2024,2025,forest,last,ties,7,176,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+forecast,capita,2022,2024,2025,logit,mean5,strict,7,95,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+forecast,capita,2022,2024,2025,logit,mean5,ties,7,95,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+forecast,capita,2022,2024,2025,logit,last,strict,7,150,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+forecast,capita,2022,2024,2025,logit,last,ties,7,150,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+forecast,capita,2022,2024,2025,mean5,last,strict,7,134,1,2,2,0,KIR SLB | LUX TUV | CAF | LBR TCA
+forecast,capita,2022,2024,2025,mean5,last,ties,7,134,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+forecast,capita,2023,2025,2026,forest,logit,strict,7,128,2,2,2,0,ARE TCD | CHL | DNK | LBN | LVA NZL
+forecast,capita,2023,2025,2026,forest,logit,ties,7,128,1,1,1,0,ARE | CHL | DNK | LBN | LVA | NZL | TCD
+forecast,capita,2023,2025,2026,forest,mean5,strict,7,120,3,3,3,0,ARE LVA TCD | CHL | DNK LBN NZL
+forecast,capita,2023,2025,2026,forest,mean5,ties,7,120,1,1,1,0,ARE | CHL | DNK | LBN | LVA | NZL | TCD
+forecast,capita,2023,2025,2026,forest,last,strict,7,121,1,2,2,0,ARE TCD | CHL | DNK | LBN | LVA NZL
+forecast,capita,2023,2025,2026,forest,last,ties,7,121,1,1,1,0,ARE | CHL | DNK | LBN | LVA | NZL | TCD
+forecast,capita,2023,2025,2026,logit,mean5,strict,7,139,1,1,1,0,ARE | CHL | DNK | LBN | LVA | NZL | TCD
+forecast,capita,2023,2025,2026,logit,mean5,ties,7,139,1,1,1,0,ARE | CHL | DNK | LBN | LVA | NZL | TCD
+forecast,capita,2023,2025,2026,logit,last,strict,7,124,1,1,1,0,ARE | CHL | DNK | LBN | LVA | NZL | TCD
+forecast,capita,2023,2025,2026,logit,last,ties,7,124,1,1,1,0,ARE | CHL | DNK | LBN | LVA | NZL | TCD
+forecast,capita,2023,2025,2026,mean5,last,strict,7,133,1,1,1,0,ARE | CHL | DNK | LBN | LVA | NZL | TCD
+forecast,capita,2023,2025,2026,mean5,last,ties,7,133,1,1,1,0,ARE | CHL | DNK | LBN | LVA | NZL | TCD
+forecast,worker,2014,2019,2020,forest,logit,strict,6,74,2,2,2,0,BGR SYR | RUS UKR | ITA ZWE
+forecast,worker,2014,2019,2020,forest,logit,ties,6,74,1,1,2,1,BGR | RUS SYR | ITA | UKR ZWE
+forecast,worker,2014,2019,2020,forest,mean5,strict,6,73,4,4,4,0,BGR RUS SYR UKR | ITA ZWE
+forecast,worker,2014,2019,2020,forest,mean5,ties,6,73,1,1,1,0,BGR | ITA | RUS | SYR | UKR | ZWE
+forecast,worker,2014,2019,2020,forest,last,strict,6,43,1,2,2,0,ITA ZWE | BGR | RUS | SYR UKR
+forecast,worker,2014,2019,2020,forest,last,ties,6,43,1,1,1,0,BGR | ITA | RUS | SYR | UKR | ZWE
+forecast,worker,2014,2019,2020,logit,mean5,strict,6,61,3,3,3,0,BGR RUS UKR | ITA SYR ZWE
+forecast,worker,2014,2019,2020,logit,mean5,ties,6,61,1,1,1,0,BGR | ITA | RUS | SYR | UKR | ZWE
+forecast,worker,2014,2019,2020,logit,last,strict,6,45,1,2,2,0,ITA ZWE | RUS UKR | BGR SYR
+forecast,worker,2014,2019,2020,logit,last,ties,6,45,1,1,1,0,BGR | ITA | RUS | SYR | UKR | ZWE
+forecast,worker,2014,2019,2020,mean5,last,strict,6,53,2,2,2,0,ITA ZWE | BGR | RUS | SYR UKR
+forecast,worker,2014,2019,2020,mean5,last,ties,6,53,1,1,1,0,BGR | ITA | RUS | SYR | UKR | ZWE
+forecast,worker,2015,2019,2020,forest,logit,strict,4,96,1,1,1,0,IRQ | SGP | ZMB | ZWE
+forecast,worker,2015,2019,2020,forest,logit,ties,4,96,1,1,1,0,IRQ | SGP | ZMB | ZWE
+forecast,worker,2015,2019,2020,forest,mean5,strict,4,104,2,2,2,0,SGP ZWE | IRQ ZMB
+forecast,worker,2015,2019,2020,forest,mean5,ties,4,104,1,1,1,0,IRQ | SGP | ZMB | ZWE
+forecast,worker,2015,2019,2020,forest,last,strict,4,98,1,1,1,0,IRQ | SGP | ZMB | ZWE
+forecast,worker,2015,2019,2020,forest,last,ties,4,98,1,1,1,0,IRQ | SGP | ZMB | ZWE
+forecast,worker,2015,2019,2020,logit,mean5,strict,4,67,1,1,1,0,IRQ | SGP | ZMB | ZWE
+forecast,worker,2015,2019,2020,logit,mean5,ties,4,67,1,1,1,0,IRQ | SGP | ZMB | ZWE
+forecast,worker,2015,2019,2020,logit,last,strict,4,51,1,1,1,0,IRQ | SGP | ZMB | ZWE
+forecast,worker,2015,2019,2020,logit,last,ties,4,51,1,1,1,0,IRQ | SGP | ZMB | ZWE
+forecast,worker,2015,2019,2020,mean5,last,strict,4,62,2,2,2,0,IRQ ZWE | SGP ZMB
+forecast,worker,2015,2019,2020,mean5,last,ties,4,62,1,1,1,0,IRQ | SGP | ZMB | ZWE
+forecast,worker,2016,2019,2020,forest,logit,strict,8,110,3,3,3,0,BOL NZL RUS | KWT LTU | GHA JPN NGA
+forecast,worker,2016,2019,2020,forest,logit,ties,8,110,1,1,2,1,BOL LTU | KWT NZL | GHA | JPN | NGA RUS
+forecast,worker,2016,2019,2020,forest,mean5,strict,8,87,2,2,2,0,BOL RUS | GHA | JPN | KWT | LTU | NGA NZL
+forecast,worker,2016,2019,2020,forest,mean5,ties,8,87,1,1,1,0,BOL | GHA | JPN | KWT | LTU | NGA | NZL | RUS
+forecast,worker,2016,2019,2020,forest,last,strict,8,85,1,2,2,0,BOL RUS | GHA | JPN | KWT | LTU | NGA NZL
+forecast,worker,2016,2019,2020,forest,last,ties,8,85,1,1,1,0,BOL | GHA | JPN | KWT | LTU | NGA | NZL | RUS
+forecast,worker,2016,2019,2020,logit,mean5,strict,8,75,3,3,3,0,BOL NZL RUS | JPN KWT LTU | GHA NGA
+forecast,worker,2016,2019,2020,logit,mean5,ties,8,75,1,1,1,0,BOL | GHA | JPN | KWT | LTU | NGA | NZL | RUS
+forecast,worker,2016,2019,2020,logit,last,strict,8,59,2,2,2,0,KWT LTU | NZL RUS | BOL | GHA | JPN NGA
+forecast,worker,2016,2019,2020,logit,last,ties,8,59,1,1,2,1,BOL | GHA | JPN | KWT | LTU RUS | NGA NZL
+forecast,worker,2016,2019,2020,mean5,last,strict,8,72,2,2,2,0,KWT LTU | BOL | GHA | JPN | NGA | NZL RUS
+forecast,worker,2016,2019,2020,mean5,last,ties,8,72,1,1,1,0,BOL | GHA | JPN | KWT | LTU | NGA | NZL | RUS
+forecast,worker,2017,2019,2020,forest,logit,strict,17,104,2,3,3,0,BHS HND NZL | CRI IRQ SUR | MRT UGA | BWA PRK | CHL | COL | ERI SLV | GMB LSO PRY
+forecast,worker,2017,2019,2020,forest,logit,ties,17,104,1,1,2,1,BHS SLV | BWA IRQ | MRT UGA | HND NZL | CHL | COL | CRI | ERI | GMB | LSO | PRK | PRY SUR
+forecast,worker,2017,2019,2020,forest,mean5,strict,17,87,2,3,3,0,BWA CRI UGA | GMB SUR | HND NZL | BHS ERI | CHL | COL | IRQ | LSO | MRT | PRK PRY SLV
+forecast,worker,2017,2019,2020,forest,mean5,ties,17,87,1,1,2,1,BHS NZL | BWA | CRI GMB | CHL | COL | ERI | HND SLV | IRQ | LSO | MRT | PRK | PRY | SUR UGA
+forecast,worker,2017,2019,2020,forest,last,strict,17,67,4,4,4,0,CHL ERI HND NZL | BWA CRI MRT SUR | IRQ LSO | PRK PRY | BHS | COL GMB SLV UGA
+forecast,worker,2017,2019,2020,forest,last,ties,17,67,1,1,2,1,BHS | BWA IRQ | CHL HND | LSO MRT | COL | CRI | ERI NZL | GMB | PRK | PRY | SLV | SUR UGA
+forecast,worker,2017,2019,2020,logit,mean5,strict,17,77,2,3,3,0,CHL GMB IRQ | LSO MRT UGA | BWA SUR | ERI HND | PRK PRY | BHS | COL | CRI NZL SLV
+forecast,worker,2017,2019,2020,logit,mean5,ties,17,77,1,1,2,1,BHS | BWA | GMB SUR | IRQ LSO | MRT UGA | CHL | COL | CRI | ERI | HND | NZL | PRK PRY | SLV
+forecast,worker,2017,2019,2020,logit,last,strict,17,85,3,4,4,0,BHS LSO SLV UGA | CHL NZL | HND IRQ | GMB PRK | BWA | COL | CRI | ERI MRT PRY SUR
+forecast,worker,2017,2019,2020,logit,last,ties,17,85,1,1,2,1,BHS | CHL NZL | HND IRQ | BWA | COL | CRI | ERI | GMB | LSO | MRT | PRK | PRY | SLV | SUR UGA
+forecast,worker,2017,2019,2020,mean5,last,strict,17,92,3,4,4,0,BWA GMB MRT SUR | CHL CRI NZL | IRQ LSO PRY | BHS ERI | COL | HND PRK SLV UGA
+forecast,worker,2017,2019,2020,mean5,last,ties,17,92,1,1,2,1,BHS LSO | BWA IRQ | CHL NZL | CRI SUR | GMB MRT | COL | ERI | HND | PRK | PRY | SLV UGA
+forecast,worker,2018,2020,2021,forest,logit,strict,19,146,2,2,3,1,ARE TON WSM | DNK OMN | COM ITA MEX | LCA TTO | MOZ PRY SYR | MRT TUR | PRT SWZ | ALB LSO
+forecast,worker,2018,2020,2021,forest,logit,ties,19,146,1,1,2,1,ALB | ARE | MRT TUR | PRY SYR | COM | DNK OMN | ITA | LCA MEX | LSO | MOZ | PRT | SWZ | TON | TTO WSM
+forecast,worker,2018,2020,2021,forest,mean5,strict,19,144,2,3,3,0,ALB MRT PRY | LCA MEX SWZ | PRT SYR TTO | DNK OMN | ITA TON TUR | ARE | COM | LSO MOZ WSM
+forecast,worker,2018,2020,2021,forest,mean5,ties,19,144,1,1,2,1,ALB | ARE | COM OMN | PRT SWZ | DNK SYR | LCA MEX | MRT PRY | TON TTO | ITA | LSO | MOZ | TUR WSM
+forecast,worker,2018,2020,2021,forest,last,strict,19,150,1,3,3,0,PRT SYR TON | ARE WSM | MRT PRY | OMN SWZ | ALB | COM ITA | DNK | LCA | LSO | MEX | MOZ TTO TUR
+forecast,worker,2018,2020,2021,forest,last,ties,19,150,1,1,2,1,ALB | ARE | MRT WSM | PRY SYR | OMN PRT | COM ITA | DNK | LCA | LSO | MEX | MOZ | SWZ | TON | TTO TUR
+forecast,worker,2018,2020,2021,logit,mean5,strict,19,130,4,4,4,0,LCA MEX SWZ SYR | ARE PRT TON | ALB MOZ PRY | LSO WSM | MRT TUR | COM | DNK ITA OMN TTO
+forecast,worker,2018,2020,2021,logit,mean5,ties,19,130,1,1,2,1,ALB | ARE TON | COM SYR | DNK | ITA | LCA | LSO | MEX | MOZ PRY | MRT | OMN | PRT | SWZ | TTO | TUR WSM
+forecast,worker,2018,2020,2021,logit,last,strict,19,115,5,5,5,0,MOZ MRT PRY TTO WSM | DNK ITA PRT | SWZ SYR | ALB | ARE | COM | LCA | LSO MEX OMN TON TUR
+forecast,worker,2018,2020,2021,logit,last,ties,19,115,1,1,2,1,ALB | ARE | COM SYR | DNK PRT | ITA TTO | LCA | LSO | MEX | MOZ PRY | MRT | OMN | SWZ | TON | TUR WSM
+forecast,worker,2018,2020,2021,mean5,last,strict,19,94,2,4,4,0,LSO MRT PRT TON | ARE ITA TTO WSM | LCA SWZ | ALB | COM | DNK | MEX | MOZ | OMN PRY SYR TUR
+forecast,worker,2018,2020,2021,mean5,last,ties,19,94,1,1,2,1,ALB | ARE | MRT WSM | PRT TON | COM | DNK | ITA TTO | LCA | LSO | MEX | MOZ | OMN | PRY | SWZ | SYR TUR
+forecast,worker,2019,2021,2022,forest,logit,strict,22,127,2,2,2,0,AFG BRB | BHS SUR | HND SWZ | BEL JPN | TTO TUN | STP VIR | FJI MNG | BIH | BOL | CYP | JOR | LSO PAN | NLD PRK
+forecast,worker,2019,2021,2022,forest,logit,ties,22,127,1,1,2,1,AFG | BEL | BHS | BIH | BOL | BRB | CYP | FJI | HND | JOR | JPN TUN | LSO PAN | MNG NLD | STP VIR | PRK | SUR | SWZ TTO
+forecast,worker,2019,2021,2022,forest,mean5,strict,22,134,4,4,4,0,BIH FJI JPN STP | BEL CYP LSO | MNG NLD PAN PRK | BRB VIR | HND SWZ | BHS JOR SUR | AFG BOL TTO TUN
+forecast,worker,2019,2021,2022,forest,mean5,ties,22,134,1,1,2,1,AFG | BEL MNG | CYP STP | BRB JPN | LSO PAN | PRK VIR | TTO TUN | BHS | BIH | BOL | FJI | HND | JOR | NLD | SUR SWZ
+forecast,worker,2019,2021,2022,forest,last,strict,22,96,2,2,2,0,BIH BOL | BRB PRK | BEL VIR | FJI JPN | MNG STP | JOR SWZ | TTO TUN | AFG | BHS | CYP | HND | LSO | NLD | PAN SUR
+forecast,worker,2019,2021,2022,forest,last,ties,22,96,1,1,2,1,AFG | BEL | BHS | BIH | BOL | BRB | FJI VIR | PRK STP | TTO TUN | CYP | HND | JOR | JPN NLD | LSO | MNG | PAN | SUR SWZ
+forecast,worker,2019,2021,2022,logit,mean5,strict,22,123,2,3,3,0,BIH BOL MNG | AFG CYP | BHS JOR | FJI PAN VIR | NLD STP | SUR TTO | BEL | BRB | HND | JPN | LSO | PRK SWZ TUN
+forecast,worker,2019,2021,2022,logit,mean5,ties,22,123,1,1,2,1,AFG | CYP SUR | BEL | BHS | BIH | FJI PAN | BOL | BRB | HND | JOR | JPN | LSO STP | MNG | NLD | PRK | SWZ | TTO | TUN VIR
+forecast,worker,2019,2021,2022,logit,last,strict,22,87,2,2,2,0,AFG BHS | JPN MNG | STP TUN | BEL | BIH | BOL | BRB | CYP | FJI | HND | JOR | LSO | NLD | PAN | PRK | SUR | SWZ | TTO VIR
+forecast,worker,2019,2021,2022,logit,last,ties,22,87,1,1,2,1,AFG | BEL | BHS | BIH | BOL | BRB | CYP | FJI | HND | JOR | JPN STP | LSO | MNG | NLD | PAN | PRK | SUR | SWZ | TTO | TUN VIR
+forecast,worker,2019,2021,2022,mean5,last,strict,22,113,2,4,4,0,BEL CYP LSO VIR | BIH BOL MNG | BRB JPN PRK | FJI PAN | AFG | BHS | HND | JOR | NLD | STP | SUR SWZ TTO TUN
+forecast,worker,2019,2021,2022,mean5,last,ties,22,113,1,1,2,1,AFG | BEL CYP | BHS | BIH LSO | MNG PAN | BOL | BRB | FJI | HND | JOR | JPN | NLD | PRK TTO | STP | SUR | SWZ | TUN VIR
+forecast,worker,2020,2022,2023,forest,logit,strict,36,69,2,3,3,0,ARM AUS GMB | BFA ERI GAB | BOL MLI MWI | HND UKR ZAF | BTN NER | DZA SDN | LKA NPL | MKD SEN | NIC UGA | EST NZL | AZE | COD | COM | GEO | JOR | MMR | NCL | PAK | PRI | SYR TGO TZA
+forecast,worker,2020,2022,2023,forest,logit,ties,36,69,1,1,2,1,ARM | BTN NER | DZA ZAF | BFA HND | BOL UKR | ERI NPL | GAB MWI | GMB LKA | MKD NIC | AUS UGA | EST NZL | SDN SEN | AZE | COD | COM | GEO | JOR | MLI | MMR | NCL | PAK | PRI | SYR | TGO TZA
+forecast,worker,2020,2022,2023,forest,mean5,strict,36,90,1,2,3,1,ARM MKD PAK | AUS SDN | GMB NIC TZA | AZE BOL COD | BFA ERI | MLI NCL NPL | BTN DZA | GAB JOR | HND ZAF | LKA UGA | EST NZL | NER SEN | COM | GEO | MMR | MWI | PRI | SYR TGO UKR
+forecast,worker,2020,2022,2023,forest,mean5,ties,36,90,1,1,2,1,ARM | AUS GMB | BOL ZAF | BTN DZA | COD ERI | HND MKD | BFA GAB | LKA UGA | NCL SDN | NER SEN | NIC NPL | MLI NZL | PAK TZA | AZE | COM | EST | GEO | JOR | MMR | MWI | PRI | SYR | TGO UKR
+forecast,worker,2020,2022,2023,forest,last,strict,36,42,2,3,3,0,BOL COM GMB | ARM BFA | AZE PRI | BTN TZA | GAB NPL | JOR MLI | AUS | COD | DZA | ERI | EST | GEO | HND | LKA | MKD | MMR | MWI | NCL | NER | NIC | NZL | PAK | SDN | SEN | SYR | TGO | UGA UKR ZAF
+forecast,worker,2020,2022,2023,forest,last,ties,36,42,1,1,2,1,ARM | BFA JOR | AUS | AZE PRI | BOL COM | GAB GMB | BTN | COD | DZA | ERI | EST | GEO | HND | LKA | MKD | MLI | MMR | MWI | NCL | NER | NIC | NPL | NZL | PAK | SDN | SEN | SYR | TGO | TZA | UGA | UKR ZAF
+forecast,worker,2020,2022,2023,logit,mean5,strict,36,107,2,4,4,0,DZA NCL NIC TZA | AUS BFA ERI | BOL BTN MLI | AZE HND MWI | ARM COD | GAB ZAF | JOR UKR | LKA PAK | NER TGO | COM | EST | GEO | GMB | MKD | MMR | NPL | NZL | PRI | SDN SEN SYR UGA
+forecast,worker,2020,2022,2023,logit,mean5,ties,36,107,1,1,2,1,ARM BTN | BFA COD | AUS LKA | BOL DZA | NCL NIC | PAK TZA | NER TGO | AZE UKR | HND MWI | GAB JOR | COM | ERI | EST | GEO | GMB | MKD | MLI | MMR | NPL | NZL | PRI | SDN | SEN | SYR | UGA ZAF
+forecast,worker,2020,2022,2023,logit,last,strict,36,53,2,3,3,0,BTN TGO TZA | COD MLI SEN | JOR NCL UKR | AUS LKA | BFA NIC | AZE COM | BOL GAB | HND MKD MWI | GMB UGA | NPL ZAF | ARM | DZA | ERI | EST | GEO | MMR | NER | NZL | PAK | PRI SDN SYR
+forecast,worker,2020,2022,2023,logit,last,ties,36,53,1,1,2,1,ARM | AUS TGO | AZE GAB | BFA | BTN LKA | MLI NCL | COD GMB | HND JOR | MKD NPL | BOL MWI | NIC SEN | PAK TZA | UGA UKR | COM | DZA | ERI | EST | GEO | MMR | NER | NZL | PRI | SDN | SYR ZAF
+forecast,worker,2020,2022,2023,mean5,last,strict,36,80,2,4,4,0,HND PAK TGO UGA | AZE GAB GMB | BFA BOL JOR | BTN COD COM UKR | EST NZL SDN | ARM NER TZA | DZA ERI | MLI SEN | NPL ZAF | AUS | GEO | LKA | MKD | MMR | MWI | NCL NIC PRI SYR
+forecast,worker,2020,2022,2023,mean5,last,ties,36,80,1,1,2,1,ARM BFA | AUS SDN | COD HND | DZA ERI | BOL JOR | MLI PAK | BTN TZA | NER UKR | AZE GAB | COM GMB | NPL ZAF | NZL UGA | SEN TGO | EST | GEO | LKA | MKD | MMR | MWI | NCL | NIC | PRI SYR
+forecast,worker,2021,2023,2024,forest,logit,strict,16,153,2,2,2,0,TLS TTO | AFG | BRA | CAN NOR | DZA | EGY | GMB | IRQ NGA | JOR | MWI | PAK | PRI TZA
+forecast,worker,2021,2023,2024,forest,logit,ties,16,153,1,1,1,0,AFG | BRA | CAN | DZA | EGY | GMB | IRQ | JOR | MWI | NGA | NOR | PAK | PRI | TLS | TTO | TZA
+forecast,worker,2021,2023,2024,forest,mean5,strict,16,100,2,2,2,0,BRA PAK | TLS TTO | AFG | CAN NGA | DZA | EGY | GMB | IRQ | JOR | MWI NOR | PRI TZA
+forecast,worker,2021,2023,2024,forest,mean5,ties,16,100,1,1,1,0,AFG | BRA | CAN | DZA | EGY | GMB | IRQ | JOR | MWI | NGA | NOR | PAK | PRI | TLS | TTO | TZA
+forecast,worker,2021,2023,2024,forest,last,strict,16,130,2,2,2,0,AFG PRI | CAN EGY | IRQ NOR | BRA | DZA | GMB | JOR | MWI | NGA | PAK | TLS | TTO TZA
+forecast,worker,2021,2023,2024,forest,last,ties,16,130,1,1,2,1,AFG | BRA | CAN NOR | DZA | EGY | GMB | IRQ | JOR | MWI | NGA | PAK | PRI | TLS | TTO TZA
+forecast,worker,2021,2023,2024,logit,mean5,strict,16,114,1,2,2,0,IRQ MWI | NGA PRI | EGY NOR | AFG | BRA | CAN | DZA | GMB | JOR | PAK | TLS | TTO TZA
+forecast,worker,2021,2023,2024,logit,mean5,ties,16,114,1,1,1,0,AFG | BRA | CAN | DZA | EGY | GMB | IRQ | JOR | MWI | NGA | NOR | PAK | PRI | TLS | TTO | TZA
+forecast,worker,2021,2023,2024,logit,last,strict,16,120,2,2,2,0,CAN DZA | EGY NOR | JOR PRI | AFG | BRA | GMB | IRQ | MWI | NGA | PAK | TLS | TTO TZA
+forecast,worker,2021,2023,2024,logit,last,ties,16,120,1,1,2,1,AFG | BRA | CAN | DZA EGY | GMB | IRQ | JOR | MWI | NGA | NOR | PAK | PRI | TLS | TTO TZA
+forecast,worker,2021,2023,2024,mean5,last,strict,16,136,3,3,3,0,AFG JOR PRI | GMB NOR | TLS TTO | BRA | CAN | DZA | EGY | IRQ | MWI | NGA PAK TZA
+forecast,worker,2021,2023,2024,mean5,last,ties,16,136,1,1,1,0,AFG | BRA | CAN | DZA | EGY | GMB | IRQ | JOR | MWI | NGA | NOR | PAK | PRI | TLS | TTO | TZA
+forecast,worker,2022,2024,2025,forest,logit,strict,26,94,4,6,6,0,IRN LTU MKD PNG SLE SWZ | AGO SRB SUR TLS | DEU GTM HUN | POL TKM TZA | BFA NIC | DNK TUN | AFG GHA KWT QAT TON UGA
+forecast,worker,2022,2024,2025,forest,logit,ties,26,94,1,1,2,1,AFG | AGO | BFA DNK | DEU TUN | PNG SWZ | MKD NIC | LTU POL | SRB TLS | SLE SUR | GHA | GTM | HUN | IRN | KWT | QAT | TKM TZA | TON UGA
+forecast,worker,2022,2024,2025,forest,mean5,strict,26,95,2,2,2,0,AFG AGO | DEU PNG | DNK GTM | IRN SLE | KWT TLS | LTU UGA | MKD TZA | QAT SRB | HUN SWZ | BFA | GHA | NIC | POL | SUR | TKM | TON TUN
+forecast,worker,2022,2024,2025,forest,mean5,ties,26,95,1,1,2,1,AFG | AGO KWT | BFA SWZ | DEU MKD | DNK PNG | GHA | GTM | HUN | IRN SLE | LTU | NIC | POL | QAT | SRB | SUR | TKM TZA | TLS | TON | TUN UGA
+forecast,worker,2022,2024,2025,forest,last,strict,26,94,2,2,2,0,AFG IRN | DNK TUN | BFA LTU | NIC SRB | QAT SUR | HUN TON | MKD TZA | SLE SWZ | AGO | DEU | GHA | GTM | KWT | PNG | POL | TKM | TLS UGA
+forecast,worker,2022,2024,2025,forest,last,ties,26,94,1,1,2,1,AFG | AGO | BFA NIC | DNK SRB | QAT SUR | SLE SWZ | HUN TON | DEU | GHA | GTM | IRN | KWT | LTU | TZA UGA | MKD | PNG | POL | TKM | TLS TUN
+forecast,worker,2022,2024,2025,logit,mean5,strict,26,94,2,2,3,1,AFG AGO | BFA LTU | PNG TUN TZA | POL TON | SUR TLS | SLE SWZ | DEU | DNK | GHA | GTM | HUN | IRN | KWT | MKD | NIC | QAT | SRB TKM UGA
+forecast,worker,2022,2024,2025,logit,mean5,ties,26,94,1,1,2,1,AFG | AGO | BFA | LTU TUN | DEU | DNK | GHA | GTM | HUN | IRN | KWT | MKD | NIC | PNG | TON TZA | POL | QAT | SLE | SRB | SUR SWZ | TKM | TLS UGA
+forecast,worker,2022,2024,2025,logit,last,strict,26,68,1,2,2,0,AFG AGO | DEU GTM | IRN TLS | NIC SRB | PNG SLE | QAT SWZ | SUR TON | GHA TUN | HUN TZA | DNK UGA | BFA | KWT | LTU | MKD | POL TKM
+forecast,worker,2022,2024,2025,logit,last,ties,26,68,1,1,2,1,AFG | AGO TLS | IRN SLE | NIC SRB | PNG SWZ | GTM HUN | DEU TON | DNK TUN | GHA TZA | BFA | KWT | LTU | MKD | POL | QAT | SUR | TKM UGA
+forecast,worker,2022,2024,2025,mean5,last,strict,26,120,2,4,4,0,GHA POL TON TUN | LTU NIC SRB UGA | HUN PNG SUR TZA | GTM QAT SWZ | IRN SLE | KWT TLS | AFG | AGO | BFA | DEU DNK MKD TKM
+forecast,worker,2022,2024,2025,mean5,last,ties,26,120,1,1,2,1,AFG | AGO | BFA LTU | PNG SRB | HUN TON | SUR TZA | NIC SLE | IRN SWZ | KWT TLS | DEU GTM | DNK MKD | GHA | POL | QAT | TKM | TUN UGA
+forecast,worker,2023,2025,2026,forest,logit,strict,21,75,3,3,3,0,DNK LKA MNE | GAB NZL | LVA MUS | NOR ZMB | BFA | BHR | BRN | EGY | JAM | MEX | MMR | PRI | SLB | SWZ TTO ZWE
+forecast,worker,2023,2025,2026,forest,logit,ties,21,75,1,1,2,1,BFA | BHR | BRN | DNK | EGY | GAB | NOR NZL | JAM | LKA | LVA | MEX | MMR | MNE | MUS | PRI | SLB | SWZ | TTO | ZMB ZWE
+forecast,worker,2023,2025,2026,forest,mean5,strict,21,119,1,2,2,0,BFA LKA | EGY MMR | LVA MUS | BRN NZL | GAB ZMB | BHR | DNK | JAM | MEX | MNE | NOR SLB | PRI | SWZ | TTO ZWE
+forecast,worker,2023,2025,2026,forest,mean5,ties,21,119,1,1,2,1,BFA | LKA LVA | BHR | BRN | DNK NZL | EGY MMR | GAB | JAM | MEX | MNE | MUS | NOR SLB | PRI | SWZ | TTO | ZMB ZWE
+forecast,worker,2023,2025,2026,forest,last,strict,21,120,3,3,3,0,BFA LVA MUS | JAM MEX ZWE | BRN MNE | EGY MMR | PRI SLB | TTO ZMB | BHR | DNK | GAB | LKA | NOR NZL SWZ
+forecast,worker,2023,2025,2026,forest,last,ties,21,120,1,1,2,1,BFA | BHR | BRN | DNK | EGY LVA | GAB | JAM | LKA | MEX | PRI ZMB | SLB TTO | MMR | MNE | MUS | NOR | NZL | SWZ ZWE
+forecast,worker,2023,2025,2026,logit,mean5,strict,21,121,2,2,2,0,BFA MNE | BHR JAM | EGY MMR | LVA MUS | MEX SWZ | SLB ZMB | BRN | DNK | GAB | LKA | NOR | NZL | PRI | TTO ZWE
+forecast,worker,2023,2025,2026,logit,mean5,ties,21,121,1,1,2,1,BFA | BHR | BRN | DNK | EGY | GAB | JAM | LKA | LVA | MEX | MMR | MNE | MUS | NOR | NZL | SLB SWZ | PRI | TTO | ZMB ZWE
+forecast,worker,2023,2025,2026,logit,last,strict,21,109,2,3,3,0,GAB SLB TTO | BRN DNK NZL | BFA MNE | BHR JAM | EGY MMR | LKA MUS | MEX ZMB | PRI ZWE | LVA NOR SWZ
+forecast,worker,2023,2025,2026,logit,last,ties,21,109,1,1,2,1,BFA | LKA MNE | BHR | PRI ZWE | BRN | DNK MEX | GAB ZMB | SLB TTO | EGY LVA | JAM | MMR | MUS | NOR | NZL SWZ
+forecast,worker,2023,2025,2026,mean5,last,strict,21,94,2,4,4,0,GAB MEX NOR ZMB | BRN MUS NZL | PRI SLB SWZ | JAM TTO ZWE | BFA | BHR | DNK | EGY | LKA LVA MMR MNE
+forecast,worker,2023,2025,2026,mean5,last,ties,21,94,1,1,2,1,BFA | BHR | BRN | GAB NOR | PRI SLB | NZL SWZ | DNK | EGY | JAM | LKA | LVA | MEX | TTO ZWE | MMR | MNE | MUS ZMB
+nowcast,capita,2018,2020,2021,forest,logit,strict,9,93,3,3,3,0,SDN SOM TLS | FSM MRT | AIA | ARE LSO NRU
+nowcast,capita,2018,2020,2021,forest,logit,ties,9,93,1,1,1,0,AIA | ARE | FSM | LSO | MRT | NRU | SDN | SOM | TLS
+nowcast,capita,2018,2020,2021,forest,mean5,strict,9,112,3,3,3,0,SDN SOM TLS | AIA FSM | ARE | LSO MRT NRU
+nowcast,capita,2018,2020,2021,forest,mean5,ties,9,112,1,1,2,1,AIA | FSM SDN | ARE | LSO | MRT | NRU | SOM TLS
+nowcast,capita,2018,2020,2021,forest,last,strict,9,92,2,2,2,0,FSM LSO | SDN TLS | AIA | ARE | MRT | NRU SOM
+nowcast,capita,2018,2020,2021,forest,last,ties,9,92,1,1,1,0,AIA | ARE | FSM | LSO | MRT | NRU | SDN | SOM | TLS
+nowcast,capita,2018,2020,2021,logit,mean5,strict,9,131,2,2,2,0,AIA FSM | ARE | LSO | MRT | NRU | SDN SOM | TLS
+nowcast,capita,2018,2020,2021,logit,mean5,ties,9,131,1,1,1,0,AIA | ARE | FSM | LSO | MRT | NRU | SDN | SOM | TLS
+nowcast,capita,2018,2020,2021,logit,last,strict,9,91,2,2,2,0,AIA NRU | FSM MRT | SDN TLS | ARE | LSO SOM
+nowcast,capita,2018,2020,2021,logit,last,ties,9,91,1,1,2,1,AIA TLS | FSM MRT | ARE | LSO | NRU | SDN SOM
+nowcast,capita,2018,2020,2021,mean5,last,strict,9,90,2,2,2,0,AIA FSM | SDN TLS | ARE | LSO | MRT | NRU SOM
+nowcast,capita,2018,2020,2021,mean5,last,ties,9,90,1,1,2,1,AIA TLS | ARE | FSM | LSO | MRT | NRU | SDN SOM
+nowcast,capita,2019,2021,2022,forest,logit,strict,15,149,2,2,2,0,BLZ LCA | LBY SOM | LIE NCL | CUB PAK | BDI | BHS | KIR | SGP | STP | SUR TKM
+nowcast,capita,2019,2021,2022,forest,logit,ties,15,149,1,1,1,0,BDI | BHS | BLZ | CUB | KIR | LBY | LCA | LIE | NCL | PAK | SGP | SOM | STP | SUR | TKM
+nowcast,capita,2019,2021,2022,forest,mean5,strict,15,155,2,3,3,0,BHS LBY SOM | BDI BLZ | KIR LIE | CUB STP | NCL SGP | LCA | PAK SUR TKM
+nowcast,capita,2019,2021,2022,forest,mean5,ties,15,155,1,1,1,0,BDI | BHS | BLZ | CUB | KIR | LBY | LCA | LIE | NCL | PAK | SGP | SOM | STP | SUR | TKM
+nowcast,capita,2019,2021,2022,forest,last,strict,15,146,2,2,2,0,LBY SOM | CUB PAK | BDI LCA | BHS | BLZ | KIR | LIE NCL | SGP | STP | SUR TKM
+nowcast,capita,2019,2021,2022,forest,last,ties,15,146,1,1,1,0,BDI | BHS | BLZ | CUB | KIR | LBY | LCA | LIE | NCL | PAK | SGP | SOM | STP | SUR | TKM
+nowcast,capita,2019,2021,2022,logit,mean5,strict,15,104,3,3,3,0,KIR LIE NCL | CUB SGP STP | BDI | BHS | BLZ | LBY | LCA | PAK | SOM SUR TKM
+nowcast,capita,2019,2021,2022,logit,mean5,ties,15,104,1,1,1,0,BDI | BHS | BLZ | CUB | KIR | LBY | LCA | LIE | NCL | PAK | SGP | SOM | STP | SUR | TKM
+nowcast,capita,2019,2021,2022,logit,last,strict,15,169,2,2,2,0,BDI BLZ | CUB LCA | KIR SOM | BHS | LBY | LIE | NCL SGP | PAK | STP | SUR TKM
+nowcast,capita,2019,2021,2022,logit,last,ties,15,169,1,1,2,1,BDI BLZ | BHS | CUB LCA | KIR SOM | LBY | LIE | NCL SGP | PAK | STP | SUR TKM
+nowcast,capita,2019,2021,2022,mean5,last,strict,15,174,1,1,1,0,BDI | BHS | BLZ | CUB | KIR | LBY | LCA | LIE | NCL | PAK | SGP | SOM | STP | SUR | TKM
+nowcast,capita,2019,2021,2022,mean5,last,ties,15,174,1,1,1,0,BDI | BHS | BLZ | CUB | KIR | LBY | LCA | LIE | NCL | PAK | SGP | SOM | STP | SUR | TKM
+nowcast,capita,2020,2022,2023,forest,logit,strict,7,120,2,2,2,0,BEN NRU | BMU TON | CYM MHL | SYR
+nowcast,capita,2020,2022,2023,forest,logit,ties,7,120,1,1,1,0,BEN | BMU | CYM | MHL | NRU | SYR | TON
+nowcast,capita,2020,2022,2023,forest,mean5,strict,7,134,2,3,3,0,BEN MHL TON | BMU | CYM NRU SYR
+nowcast,capita,2020,2022,2023,forest,mean5,ties,7,134,1,1,1,0,BEN | BMU | CYM | MHL | NRU | SYR | TON
+nowcast,capita,2020,2022,2023,forest,last,strict,7,75,3,3,3,0,BEN BMU TON | CYM MHL SYR | NRU
+nowcast,capita,2020,2022,2023,forest,last,ties,7,75,1,1,2,1,BEN | SYR TON | BMU | CYM | MHL NRU
+nowcast,capita,2020,2022,2023,logit,mean5,strict,7,100,2,2,2,0,CYM MHL | NRU TON | BEN | BMU SYR
+nowcast,capita,2020,2022,2023,logit,mean5,ties,7,100,1,1,1,0,BEN | BMU | CYM | MHL | NRU | SYR | TON
+nowcast,capita,2020,2022,2023,logit,last,strict,7,95,2,3,3,0,BEN BMU MHL | SYR TON | CYM NRU
+nowcast,capita,2020,2022,2023,logit,last,ties,7,95,1,1,2,1,BEN | MHL SYR | BMU | CYM | NRU TON
+nowcast,capita,2020,2022,2023,mean5,last,strict,7,120,2,3,3,0,BEN BMU MHL | NRU SYR | CYM TON
+nowcast,capita,2020,2022,2023,mean5,last,ties,7,120,1,1,2,1,BEN | MHL SYR | BMU | CYM | NRU TON
+nowcast,capita,2021,2023,2024,forest,logit,strict,10,138,1,2,2,0,GNQ IRQ | BDI | BTN | LBR | LIE | MMR | MNG | SOM TLS
+nowcast,capita,2021,2023,2024,forest,logit,ties,10,138,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | LIE | MMR | MNG | SOM | TLS
+nowcast,capita,2021,2023,2024,forest,mean5,strict,10,183,1,2,2,0,GNQ IRQ | BDI SOM | BTN MNG | LBR | LIE | MMR TLS
+nowcast,capita,2021,2023,2024,forest,mean5,ties,10,183,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | LIE | MMR | MNG | SOM | TLS
+nowcast,capita,2021,2023,2024,forest,last,strict,10,140,2,2,2,0,GNQ IRQ | BDI | BTN | LBR | LIE | MMR | MNG | SOM TLS
+nowcast,capita,2021,2023,2024,forest,last,ties,10,140,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | LIE | MMR | MNG | SOM | TLS
+nowcast,capita,2021,2023,2024,logit,mean5,strict,10,153,3,3,3,0,IRQ LBR TLS | BTN MNG | BDI | GNQ | LIE MMR SOM
+nowcast,capita,2021,2023,2024,logit,mean5,ties,10,153,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | LIE | MMR | MNG | SOM | TLS
+nowcast,capita,2021,2023,2024,logit,last,strict,10,105,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | LIE | MMR | MNG | SOM | TLS
+nowcast,capita,2021,2023,2024,logit,last,ties,10,105,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | LIE | MMR | MNG | SOM | TLS
+nowcast,capita,2021,2023,2024,mean5,last,strict,10,176,2,3,3,0,IRQ LBR TLS | BTN MNG | BDI | GNQ | LIE MMR SOM
+nowcast,capita,2021,2023,2024,mean5,last,ties,10,176,1,1,1,0,BDI | BTN | GNQ | IRQ | LBR | LIE | MMR | MNG | SOM | TLS
+nowcast,capita,2022,2024,2025,forest,logit,strict,7,175,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+nowcast,capita,2022,2024,2025,forest,logit,ties,7,175,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+nowcast,capita,2022,2024,2025,forest,mean5,strict,7,134,2,2,2,0,KIR LBR | CAF | LUX | SLB | TCA TUV
+nowcast,capita,2022,2024,2025,forest,mean5,ties,7,134,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+nowcast,capita,2022,2024,2025,forest,last,strict,7,176,2,2,2,0,CAF LUX | KIR | LBR | SLB | TCA TUV
+nowcast,capita,2022,2024,2025,forest,last,ties,7,176,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+nowcast,capita,2022,2024,2025,logit,mean5,strict,7,111,2,2,2,0,KIR LBR | CAF | LUX | SLB | TCA TUV
+nowcast,capita,2022,2024,2025,logit,mean5,ties,7,111,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+nowcast,capita,2022,2024,2025,logit,last,strict,7,160,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+nowcast,capita,2022,2024,2025,logit,last,ties,7,160,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+nowcast,capita,2022,2024,2025,mean5,last,strict,7,154,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+nowcast,capita,2022,2024,2025,mean5,last,ties,7,154,1,1,1,0,CAF | KIR | LBR | LUX | SLB | TCA | TUV
+nowcast,capita,2023,2025,2026,forest,logit,strict,9,176,1,1,1,0,AIA | ARE | CHL | DNK | LBN | LVA | NCL | NZL | TCD
+nowcast,capita,2023,2025,2026,forest,logit,ties,9,176,1,1,1,0,AIA | ARE | CHL | DNK | LBN | LVA | NCL | NZL | TCD
+nowcast,capita,2023,2025,2026,forest,mean5,strict,9,184,1,1,1,0,AIA | ARE | CHL | DNK | LBN | LVA | NCL | NZL | TCD
+nowcast,capita,2023,2025,2026,forest,mean5,ties,9,184,1,1,1,0,AIA | ARE | CHL | DNK | LBN | LVA | NCL | NZL | TCD
+nowcast,capita,2023,2025,2026,forest,last,strict,9,114,2,2,2,0,ARE NCL | AIA | CHL | DNK | LBN | LVA | NZL TCD
+nowcast,capita,2023,2025,2026,forest,last,ties,9,114,1,1,1,0,AIA | ARE | CHL | DNK | LBN | LVA | NCL | NZL | TCD
+nowcast,capita,2023,2025,2026,logit,mean5,strict,9,150,1,1,1,0,AIA | ARE | CHL | DNK | LBN | LVA | NCL | NZL | TCD
+nowcast,capita,2023,2025,2026,logit,mean5,ties,9,150,1,1,1,0,AIA | ARE | CHL | DNK | LBN | LVA | NCL | NZL | TCD
+nowcast,capita,2023,2025,2026,logit,last,strict,9,174,1,1,1,0,AIA | ARE | CHL | DNK | LBN | LVA | NCL | NZL | TCD
+nowcast,capita,2023,2025,2026,logit,last,ties,9,174,1,1,1,0,AIA | ARE | CHL | DNK | LBN | LVA | NCL | NZL | TCD
+nowcast,capita,2023,2025,2026,mean5,last,strict,9,187,1,1,1,0,AIA | ARE | CHL | DNK | LBN | LVA | NCL | NZL | TCD
+nowcast,capita,2023,2025,2026,mean5,last,ties,9,187,1,1,1,0,AIA | ARE | CHL | DNK | LBN | LVA | NCL | NZL | TCD
+nowcast,worker,2018,2020,2021,forest,logit,strict,19,137,2,2,2,0,ALB LCA | COM OMN | SYR WSM | ARE | DNK MEX | ITA | LSO | MOZ | MRT | PRT | PRY | SWZ | TON | TTO TUR
+nowcast,worker,2018,2020,2021,forest,logit,ties,19,137,1,1,1,0,ALB | ARE | COM | DNK | ITA | LCA | LSO | MEX | MOZ | MRT | OMN | PRT | PRY | SWZ | SYR | TON | TTO | TUR | WSM
+nowcast,worker,2018,2020,2021,forest,mean5,strict,19,119,2,2,3,1,COM SYR | LSO MRT SWZ | ITA LCA | PRY TON | ALB | ARE | DNK | MEX | MOZ | OMN | PRT | TTO TUR WSM
+nowcast,worker,2018,2020,2021,forest,mean5,ties,19,119,1,1,2,1,ALB | ARE | COM | DNK | ITA SYR | LCA | LSO MRT | MEX | MOZ | OMN | PRT | PRY TON | SWZ | TTO | TUR WSM
+nowcast,worker,2018,2020,2021,forest,last,strict,19,126,3,3,3,0,COM MRT SWZ | ALB SYR TTO | ARE | DNK | ITA | LCA MEX | LSO | MOZ | OMN | PRT | PRY | TON TUR WSM
+nowcast,worker,2018,2020,2021,forest,last,ties,19,126,1,1,2,1,ALB TTO | ARE | COM | DNK | ITA | LCA SYR | LSO | MEX | MOZ | MRT SWZ | OMN | PRT | PRY | TON | TUR WSM
+nowcast,worker,2018,2020,2021,logit,mean5,strict,19,100,3,4,4,0,COM OMN SWZ SYR | ALB DNK ITA LCA | LSO PRY TON | ARE WSM | MEX | MOZ | MRT PRT TTO TUR
+nowcast,worker,2018,2020,2021,logit,mean5,ties,19,100,1,1,2,1,ALB COM | SWZ SYR | ARE | PRY TON | DNK | ITA | LCA | LSO MRT | MEX | MOZ | OMN | PRT | TTO | TUR WSM
+nowcast,worker,2018,2020,2021,logit,last,strict,19,113,2,3,3,0,MEX MRT TTO | ALB COM | LCA SWZ SYR | ITA PRY | DNK LSO WSM | ARE TON TUR | MOZ OMN PRT
+nowcast,worker,2018,2020,2021,logit,last,ties,19,113,1,1,2,1,ALB | ARE | COM | DNK | ITA SYR | LCA MEX | MRT TTO | PRY WSM | LSO | MOZ | OMN | PRT | SWZ | TON TUR
+nowcast,worker,2018,2020,2021,mean5,last,strict,19,61,1,3,3,0,LCA LSO MEX | ALB ITA | MRT TTO | PRY TON | ARE | COM | DNK | MOZ | OMN | PRT | SWZ | SYR TUR WSM
+nowcast,worker,2018,2020,2021,mean5,last,ties,19,61,1,1,2,1,ALB | LCA MEX | ITA MRT | LSO TON | ARE | COM | DNK | MOZ | OMN | PRT | PRY | SWZ | SYR | TTO | TUR WSM
+nowcast,worker,2019,2021,2022,forest,logit,strict,24,89,1,2,2,0,BOL JPN | NLD STP | AFG | BEL | BHS | BIH | BRB | CUB | CYP | FJI | HND | JOR | LSO | MNG | PAN | PRK | PSE | SUR | SWZ | TTO | TUN VIR
+nowcast,worker,2019,2021,2022,forest,logit,ties,24,89,1,1,2,1,AFG | BEL | BHS | BIH | BOL | BRB | CUB | CYP | FJI | HND | JOR | JPN STP | LSO | MNG | NLD | PAN | PRK | PSE | SUR | SWZ | TTO | TUN VIR
+nowcast,worker,2019,2021,2022,forest,mean5,strict,24,109,4,5,5,0,BOL FJI MNG NLD STP | AFG SWZ VIR | BEL JPN | BHS SUR | HND LSO | BIH | BRB | CUB | CYP | JOR | PAN PRK PSE TTO TUN
+nowcast,worker,2019,2021,2022,forest,mean5,ties,24,109,1,1,2,1,AFG VIR | BHS SUR | BEL | HND NLD | JPN STP | BIH | BOL FJI | BRB | CUB | CYP | JOR | LSO | MNG | PAN | PRK | PSE | SWZ | TTO TUN
+nowcast,worker,2019,2021,2022,forest,last,strict,24,101,2,3,4,1,BOL HND SUR TTO | JPN NLD PAN PSE | BIH CUB FJI | BHS SWZ | BRB CYP LSO | JOR PRK | STP VIR | AFG BEL MNG TUN
+nowcast,worker,2019,2021,2022,forest,last,ties,24,101,1,1,2,1,AFG | BEL | BHS TTO | BIH JPN | BOL HND | BRB PRK | NLD PSE | CYP FJI | LSO STP | CUB | JOR | MNG | PAN | SUR | SWZ | TUN VIR
+nowcast,worker,2019,2021,2022,logit,mean5,strict,24,82,2,3,3,0,BOL FJI MNG | BHS SWZ | CYP HND | AFG | BEL | BIH | BRB | CUB | JOR | JPN | LSO | NLD | PAN | PRK | PSE | STP | SUR | TTO TUN VIR
+nowcast,worker,2019,2021,2022,logit,mean5,ties,24,82,1,1,1,0,AFG | BEL | BHS | BIH | BOL | BRB | CUB | CYP | FJI | HND | JOR | JPN | LSO | MNG | NLD | PAN | PRK | PSE | STP | SUR | SWZ | TTO | TUN | VIR
+nowcast,worker,2019,2021,2022,logit,last,strict,24,125,2,4,4,0,BHS BRB SWZ TTO | CUB JPN PSE TUN | BIH CYP FJI HND | BEL LSO NLD | BOL SUR VIR | JOR PRK | AFG MNG PAN STP
+nowcast,worker,2019,2021,2022,logit,last,ties,24,125,1,1,2,1,AFG | BEL FJI | JPN PSE | BIH HND | BOL VIR | JOR PRK | LSO NLD | BHS SWZ | BRB | CUB | CYP | MNG | PAN | STP | SUR | TTO TUN
+nowcast,worker,2019,2021,2022,mean5,last,strict,24,117,4,5,5,0,CUB JPN PAN PSE STP | BOL CYP FJI SUR VIR | BIH BRB HND | BHS TTO | JOR PRK | LSO NLD | AFG BEL MNG SWZ TUN
+nowcast,worker,2019,2021,2022,mean5,last,ties,24,117,1,1,2,1,AFG | BEL BOL | BHS TTO | BIH HND | CYP JPN | JOR PRK | BRB VIR | FJI PSE | LSO NLD | CUB | MNG | PAN | STP | SUR | SWZ TUN
+nowcast,worker,2020,2022,2023,forest,logit,strict,37,50,4,5,5,0,DZA ESH EST MKD NCL | ARM AUS MWI NPL | COM HND PRI | LKA MLI NIC | BTN UGA | AZE GAB | GEO SEN | MMR TZA | BFA | BOL | COD | ERI | GMB | JOR | NER | NZL | PAK | SDN SYR TGO UKR ZAF
+nowcast,worker,2020,2022,2023,forest,logit,ties,37,50,1,1,2,1,ARM LKA | AUS | BTN NCL | COM PRI | DZA UGA | EST NPL | AZE | BFA | BOL | COD | ERI | ESH NIC | GAB | GEO | GMB | HND | JOR | MKD | MLI | MMR | MWI | NER | NZL | PAK | SDN | SEN | SYR | TGO | TZA | UKR ZAF
+nowcast,worker,2020,2022,2023,forest,mean5,strict,37,116,4,4,4,0,AZE ERI GAB JOR | MMR SEN TZA | ARM PAK | AUS UGA | BFA COD | BOL NER | HND ZAF | NPL TGO | COM PRI | BTN EST | DZA ESH | GEO | GMB | LKA | MKD | MLI | MWI | NCL | NIC | NZL SDN SYR UKR
+nowcast,worker,2020,2022,2023,forest,mean5,ties,37,116,1,1,2,1,ARM | BFA PAK | BOL COD | SEN TZA | NER TGO | AUS | PRI UGA | AZE | HND JOR | BTN EST | COM | DZA ESH | ERI | GAB | GEO | GMB | LKA | MKD | MLI | MMR | MWI | NCL | NIC | NPL | NZL | SDN | SYR | UKR ZAF
+nowcast,worker,2020,2022,2023,forest,last,strict,37,37,2,3,3,0,BOL BTN ESH | ARM GEO | MMR SEN TZA | AZE MKD | BFA LKA | DZA MLI | COM NER | NPL PAK | TGO UKR | AUS | COD | ERI | EST | GAB | GMB | HND | JOR | MWI | NCL | NIC | NZL | PRI | SDN | SYR UGA ZAF
+nowcast,worker,2020,2022,2023,forest,last,ties,37,37,1,1,2,1,ARM | ESH UKR | GEO TGO | BFA LKA | BTN MLI | AUS | AZE | BOL | COD | COM | DZA | ERI | EST | GAB | GMB | HND | JOR | MKD | MMR TZA | NPL SEN | MWI | NCL | NER | NIC | NZL | PAK | PRI | SDN | SYR | UGA ZAF
+nowcast,worker,2020,2022,2023,logit,mean5,strict,37,93,2,3,3,0,ARM BFA GEO | AZE HND JOR | BOL PAK TZA | COM ZAF | COD ESH | LKA NER | BTN GMB MWI | MLI NCL | NIC NPL TGO | AUS | DZA | ERI | EST | GAB | MKD | MMR | NZL | PRI | SDN | SEN | SYR UGA UKR
+nowcast,worker,2020,2022,2023,logit,mean5,ties,37,93,1,1,2,1,ARM | GEO TZA | BOL NIC | BFA PAK | AUS | AZE | COM JOR | BTN MWI | COD | NER TGO | DZA ESH | MLI NPL | ERI | EST NCL | GAB | GMB | HND | LKA | MKD | MMR | NZL | PRI | SDN | SEN | SYR | UGA | UKR ZAF
+nowcast,worker,2020,2022,2023,logit,last,strict,37,71,2,4,4,0,BTN NIC SEN TGO | BFA LKA NER UKR | AUS COD GEO NPL | BOL ESH EST GMB | DZA MWI NCL | GAB SYR | PAK TZA | ARM | AZE | COM | ERI | HND | JOR | MKD | MLI | MMR | NZL | PRI SDN UGA ZAF
+nowcast,worker,2020,2022,2023,logit,last,ties,37,71,1,1,2,1,ARM | AUS NER | AZE | BFA | NPL UKR | PAK SEN | GEO TZA | DZA NCL | BOL COD | BTN GMB | ESH EST | LKA MLI | NIC TGO | COM | ERI | GAB | HND | JOR | MKD | MMR | MWI | NZL | PRI | SDN | SYR | UGA ZAF
+nowcast,worker,2020,2022,2023,mean5,last,strict,37,111,2,2,2,0,BOL NPL | ERI GAB | GMB PRI | AUS COD | PAK UKR | ARM | AZE | BFA | BTN | COM | DZA | ESH | EST NER | GEO TGO | HND | JOR | LKA | MKD | MLI | MMR | MWI | NCL | NIC | NZL | SDN | SEN | SYR | TZA | UGA ZAF
+nowcast,worker,2020,2022,2023,mean5,last,ties,37,111,1,1,2,1,ARM | AUS GMB | AZE | BFA | BOL | PAK UKR | BTN | COD | COM | DZA | ERI | ESH | EST NER | GAB | GEO TGO | HND | JOR | LKA NPL | MKD | MLI | MMR | MWI | NCL | NIC | NZL | PRI | SDN | SEN | SYR | TZA | UGA ZAF
+nowcast,worker,2021,2023,2024,forest,logit,strict,21,132,4,4,4,0,CAN MWI NOR PYF | PRI PRK TLS | PAK TZA | SOM VEN | AFG | BRA | DZA | EGY | GMB | IRQ | JOR NCL NGA TTO
+nowcast,worker,2021,2023,2024,forest,logit,ties,21,132,1,1,2,1,AFG | BRA | CAN | DZA | EGY | GMB | IRQ | JOR | MWI | NCL | NGA | NOR | PAK | PRI | PRK | TLS VEN | PYF | SOM | TTO TZA
+nowcast,worker,2021,2023,2024,forest,mean5,strict,21,130,3,3,3,0,AFG TLS TTO | PRI SOM VEN | JOR NGA | MWI NCL | BRA | CAN | DZA | EGY | GMB | IRQ | NOR | PAK | PRK PYF TZA
+nowcast,worker,2021,2023,2024,forest,mean5,ties,21,130,1,1,2,1,AFG | SOM VEN | JOR PRI | NGA TLS | BRA | CAN | DZA | EGY | GMB | IRQ | MWI | NCL | NOR | PAK | PRK | PYF | TTO TZA
+nowcast,worker,2021,2023,2024,forest,last,strict,21,122,2,3,3,0,CAN GMB MWI | AFG SOM | DZA NOR | IRQ VEN | JOR TTO | PYF TZA | BRA | EGY | NCL | NGA | PAK | PRI PRK TLS
+nowcast,worker,2021,2023,2024,forest,last,ties,21,122,1,1,2,1,AFG | SOM VEN | BRA TTO | CAN | DZA GMB | PYF TZA | EGY | IRQ | JOR | MWI | NCL | NGA | NOR | PAK | PRI | PRK TLS
+nowcast,worker,2021,2023,2024,logit,mean5,strict,21,101,2,2,2,0,IRQ PRI | JOR TTO | PRK TLS | EGY TZA | AFG | BRA | CAN | DZA | GMB | MWI | NCL | NGA | NOR | PAK | PYF | SOM VEN
+nowcast,worker,2021,2023,2024,logit,mean5,ties,21,101,1,1,2,1,AFG | BRA TTO | CAN | DZA | EGY | GMB | IRQ | JOR | MWI | NCL | NGA | NOR | PAK | PRI | PRK | PYF | SOM | TLS | TZA VEN
+nowcast,worker,2021,2023,2024,logit,last,strict,21,116,2,3,3,0,IRQ JOR TLS | AFG PRK | DZA NOR | GMB MWI TZA | NGA TTO | BRA | CAN | EGY | NCL | PAK | PRI | PYF SOM VEN
+nowcast,worker,2021,2023,2024,logit,last,ties,21,116,1,1,2,1,AFG | PRK TLS | NGA TTO | BRA | CAN | DZA | EGY | GMB | IRQ | JOR | MWI | NCL | NOR | PAK | PRI | PYF | SOM | TZA VEN
+nowcast,worker,2021,2023,2024,mean5,last,strict,21,110,1,2,2,0,AFG IRQ | DZA NOR | GMB NCL | PRK TLS | NGA TTO | BRA | CAN | EGY | JOR | MWI | PAK TZA | PRI | PYF | SOM VEN
+nowcast,worker,2021,2023,2024,mean5,last,ties,21,110,1,1,2,1,AFG | IRQ TLS | BRA | CAN DZA | GMB NCL | EGY | JOR | MWI | NGA | NOR | PAK TZA | PRI | PRK | PYF | SOM | TTO VEN
+nowcast,worker,2022,2024,2025,forest,logit,strict,30,118,2,3,3,0,DNK TON VIR | ERI NCL SLE | AFG NIC | AGO KWT | DEU TLS | GTM SRB | HUN LTU PYF | PNG SUR | GHA TUN UGA | BFA | IRN | MKD | POL | QAT | SWZ TKM TZA
+nowcast,worker,2022,2024,2025,forest,logit,ties,30,118,1,1,2,1,AFG | AGO | BFA | DEU ERI | GTM TLS | NCL SLE | PNG SRB | SUR TON | DNK | GHA | HUN | PYF TUN | IRN | KWT | LTU | MKD | NIC | POL | QAT | SWZ | TKM | TZA | UGA VIR
+nowcast,worker,2022,2024,2025,forest,mean5,strict,30,115,2,3,4,1,AGO DEU KWT SLE | NCL PNG QAT SUR | ERI MKD NIC | SRB TON VIR | LTU TUN UGA | DNK PYF | GHA HUN | GTM TLS | AFG | BFA | IRN | POL SWZ TKM TZA
+nowcast,worker,2022,2024,2025,forest,mean5,ties,30,115,1,1,3,2,AFG | AGO | BFA | DEU SLE VIR | KWT SUR TON | ERI MKD NIC | LTU TUN UGA | DNK PNG SRB | GHA HUN | GTM TLS | IRN | NCL | POL | PYF SWZ | QAT TKM TZA
+nowcast,worker,2022,2024,2025,forest,last,strict,30,93,1,4,4,0,AFG PYF SLE TLS | DEU ERI SUR TUN | DNK SRB | GHA LTU | HUN TZA | NCL TON | PNG VIR | AGO | BFA | GTM | IRN | KWT | MKD | NIC | POL | QAT SWZ TKM UGA
+nowcast,worker,2022,2024,2025,forest,last,ties,30,93,1,1,2,1,AFG | DEU TUN | ERI TLS | LTU SLE | NCL TON | PNG VIR | GHA TZA | AGO | BFA | DNK | PYF SUR | GTM | HUN | IRN | KWT | MKD | NIC | POL | QAT | SRB | SWZ | TKM UGA
+nowcast,worker,2022,2024,2025,logit,mean5,strict,30,103,3,3,3,0,AGO IRN SLE | DNK PYF | LTU POL | GHA PNG VIR | AFG | BFA | DEU | ERI | GTM | HUN | KWT | MKD | NCL | NIC | QAT | SRB | SUR | SWZ | TKM | TLS | TON | TUN TZA UGA
+nowcast,worker,2022,2024,2025,logit,mean5,ties,30,103,1,1,2,1,AFG | AGO | BFA | DEU | DNK VIR | ERI | GHA PYF | GTM | HUN | IRN | KWT | LTU | MKD | NCL | NIC | PNG SWZ | POL | QAT | SLE | SRB | SUR | TKM | TLS | TON | TUN | TZA UGA
+nowcast,worker,2022,2024,2025,logit,last,strict,30,125,2,3,4,1,AFG AGO NIC TUN | ERI MKD QAT TON | BFA GTM SLE UGA | HUN PNG TZA VIR | GHA SRB TLS | DNK PYF | DEU | IRN | KWT | LTU | NCL | POL SUR SWZ TKM
+nowcast,worker,2022,2024,2025,logit,last,ties,30,125,1,1,2,1,AFG NIC | ERI TON | AGO | BFA | SLE TLS | SRB TUN | PNG UGA | GHA VIR | HUN TZA | DEU | DNK | GTM | IRN | KWT | LTU | MKD | NCL | POL | PYF | QAT | SUR | SWZ TKM
+nowcast,worker,2022,2024,2025,mean5,last,strict,30,67,2,4,5,1,ERI HUN NIC TLS | GTM KWT SLE UGA | BFA PNG SRB TON TZA | AGO IRN | GHA VIR | LTU POL | AFG QAT | SWZ TUN | DEU | DNK | MKD NCL PYF SUR TKM
+nowcast,worker,2022,2024,2025,mean5,last,ties,30,67,1,1,2,1,AFG NIC | ERI KWT | PNG TLS | GHA LTU | HUN VIR | SLE UGA | SRB TON | GTM SWZ | AGO IRN | BFA | DEU | DNK | MKD | NCL | POL | PYF | QAT | SUR | TKM | TUN TZA
+nowcast,worker,2023,2025,2026,forest,logit,strict,25,107,2,5,5,0,ERI GAB GUM PRI ZMB | BHR JAM MEX | MNE MUS TTO | BRN DNK SWZ VIR | NZL ZWE | BFA | EGY | LKA | LVA MMR NCL NOR SLB
+nowcast,worker,2023,2025,2026,forest,logit,ties,25,107,1,1,2,1,BFA | BHR | GUM MEX | MUS TTO | BRN ERI | GAB MNE | PRI ZMB | DNK | EGY | JAM | LKA SWZ | LVA | MMR | NCL | NOR | NZL | SLB | VIR ZWE
+nowcast,worker,2023,2025,2026,forest,mean5,strict,25,118,2,2,3,1,GUM JAM TTO | BHR MUS PRI | BRN NOR | GAB SWZ | ERI LKA VIR | BFA | DNK | EGY | LVA | MEX | MMR | MNE | NCL | NZL | SLB ZMB ZWE
+nowcast,worker,2023,2025,2026,forest,mean5,ties,25,118,1,1,2,1,BFA | BHR GUM | MUS NZL | BRN | DNK SWZ | NOR TTO | EGY | ERI | GAB | JAM | LKA | LVA | MEX | MMR | MNE | NCL | PRI | SLB | VIR | ZMB ZWE
+nowcast,worker,2023,2025,2026,forest,last,strict,25,127,2,3,3,0,ERI JAM MEX | BHR LKA PRI | GUM SWZ VIR | MUS ZMB | NOR TTO | NZL ZWE | BFA | BRN | DNK | EGY | GAB | LVA | MMR | MNE NCL SLB
+nowcast,worker,2023,2025,2026,forest,last,ties,25,127,1,1,2,1,BFA | BHR GUM | JAM MUS | ERI MEX | SWZ TTO | NOR VIR | NZL ZWE | BRN | DNK | EGY | GAB | LKA | LVA | MMR | MNE | NCL | PRI | SLB ZMB
+nowcast,worker,2023,2025,2026,logit,mean5,strict,25,116,2,3,3,0,BHR MNE NOR | DNK ERI NCL | LKA SWZ VIR | BRN GAB | MUS SLB | PRI ZMB | BFA | EGY | GUM | JAM | LVA | MEX | MMR | NZL TTO ZWE
+nowcast,worker,2023,2025,2026,logit,mean5,ties,25,116,1,1,2,1,BFA | BHR | BRN GAB | DNK | ERI SWZ | EGY | GUM | JAM | LKA VIR | LVA | MEX | MMR | MNE NOR | MUS SLB | NCL | NZL | PRI | TTO | ZMB ZWE
+nowcast,worker,2023,2025,2026,logit,last,strict,25,140,1,2,2,0,BHR LKA | DNK GAB | BRN MEX | NOR VIR | BFA | EGY | ERI | GUM | JAM | LVA | MMR | MNE PRI | MUS | NCL | NZL TTO | SLB | SWZ | ZMB ZWE
+nowcast,worker,2023,2025,2026,logit,last,ties,25,140,1,1,2,1,BFA | BHR PRI | DNK GAB | LVA MEX | LKA VIR | BRN | EGY | ERI | GUM | JAM | MMR | MNE TTO | MUS | NCL | NOR | NZL | SLB | SWZ | ZMB ZWE
+nowcast,worker,2023,2025,2026,mean5,last,strict,25,159,1,2,2,0,BHR BRN | LVA MEX | LKA VIR | BFA | DNK | EGY | ERI | GAB | GUM | JAM | MMR | MNE TTO | MUS | NCL | NOR | NZL PRI | SLB | SWZ | ZMB ZWE
+nowcast,worker,2023,2025,2026,mean5,last,ties,25,159,1,1,2,1,BFA | BHR PRI | BRN MEX | LVA VIR | DNK | EGY | ERI | GAB | GUM | JAM | LKA | MMR | MNE TTO | MUS | NCL | NOR | NZL | SLB | SWZ | ZMB ZWE

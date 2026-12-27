@@ -1,0 +1,93 @@
+{
+  "retrieved": "2026-12-26",
+  "archive_index": "https://datatopics.worldbank.org/world-development-indicators/wdi-archives.html",
+  "archives": [
+    {
+      "year": 2013,
+      "url": "https://databank.worldbank.org/data/download/archive/WDI_excel_2013_10.zip",
+      "workbook_timestamp": "2013-11-27",
+      "sha256": "48c36754c5c7fa9048aeee38d5fc117481210ce218167fdcd4b6f4852ea4b625",
+      "bytes": 83054391
+    },
+    {
+      "year": 2014,
+      "url": "https://databank.worldbank.org/data/download/archive/WDI_excel_2014_11.zip",
+      "workbook_timestamp": "2014-11-06",
+      "sha256": "11ede131ed23042799fdd321cc8a8553b6a3157ba16afe8eb4ce9137ea8cfd11",
+      "bytes": 82961028
+    },
+    {
+      "year": 2015,
+      "url": "https://databank.worldbank.org/data/download/archive/WDI_excel_2015_10.zip",
+      "workbook_timestamp": "2015-10-14",
+      "sha256": "42a529549f9ea2bf8414589cfad691e18706e0f6be64fd2cb8f40e18a369bedb",
+      "bytes": 82475519
+    },
+    {
+      "year": 2016,
+      "url": "https://databank.worldbank.org/data/download/archive/WDI_excel_2016_11.zip",
+      "workbook_timestamp": "2016-11-17",
+      "sha256": "e3992c87840a9fba76f8ac72b15fbab13d7d4aa076523f6cdde5624d8fd87eba",
+      "bytes": 97688163
+    },
+    {
+      "year": 2017,
+      "url": "https://databank.worldbank.org/data/download/archive/WDI_excel_2017_11_21.zip",
+      "workbook_timestamp": "2017-11-21",
+      "sha256": "e5659aa6526b11c746b153fda95a6bae1a68bef57121ade4959dae90c0e7ca85",
+      "bytes": 64658771
+    },
+    {
+      "year": 2018,
+      "url": "https://databank.worldbank.org/data/download/archive/WDI_excel_2018_11_14.zip",
+      "workbook_timestamp": "2018-11-14",
+      "sha256": "37043431fb5f2a296f33dec9dd23c2a3c2afa48dfe2569e905a2f9bad753c08d",
+      "bytes": 68997371
+    },
+    {
+      "year": 2019,
+      "url": "https://databank.worldbank.org/data/download/archive/WDI_excel_2019_10_28.zip",
+      "workbook_timestamp": "2019-10-28",
+      "sha256": "61369fffef6abbae3ba24689bed2268f70c127144d227cf590a92b419f291e65",
+      "bytes": 64787514
+    },
+    {
+      "year": 2020,
+      "url": "https://databank.worldbank.org/data/download/archive/WDI_excel_2020_10_16.zip",
+      "workbook_timestamp": "2020-10-16",
+      "sha256": "fa5c47910588bab38dc9b396d5e99468d4dc2b5b94024e62aff93568237bc7c5",
+      "bytes": 69383721
+    },
+    {
+      "year": 2021,
+      "url": "https://databank.worldbank.org/data/download/archive/WDI_excel_2021_11_23.zip",
+      "workbook_timestamp": "2021-11-29",
+      "sha256": "9078d83a20cc5ff40905c786de32203da16875f42643120f82060f02d9ac278f",
+      "bytes": 70406513
+    },
+    {
+      "year": 2022,
+      "url": "https://databank.worldbank.org/data/download/archive/WDI_excel_2022_09_16.zip",
+      "workbook_timestamp": "2022-09-16",
+      "sha256": "072fe4be4aeab191a0507a89f562af76b975efd333b648bf5ca3d7ca648adc05",
+      "bytes": 71606158
+    }
+  ],
+  "panel_hash": "727b365c64212935e6373d838729f84f75c39abb1ccda4a2de1563bafabc5571",
+  "un_2018_mirror": [
+    {
+      "year": 2018,
+      "series": "capita",
+      "url": "https://raw.githubusercontent.com/open-numbers/ddf--unstats--sdg_indicators/1f639e8bdd7250536f6ce57aa03579fd660f0604/ddf--datapoints--ny_gdp_pcap--by--geo_area--year.csv",
+      "sha256": "e7d927fba3545519a91b5e8b6e4fca44136f118a69c496fe949f1aba282029d9",
+      "bytes": 71671
+    },
+    {
+      "year": 2018,
+      "series": "worker",
+      "url": "https://raw.githubusercontent.com/open-numbers/ddf--unstats--sdg_indicators/1f639e8bdd7250536f6ce57aa03579fd660f0604/ddf--datapoints--sl_emp_pcap--by--geo_area--year.csv",
+      "sha256": "108b7c5395c967fb17091e8b89d863d6318cd363f2cce1a798b5772b71181215",
+      "bytes": 48578
+    }
+  ]
+}
