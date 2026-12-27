@@ -14,7 +14,7 @@ Vintage Guard examines this question using fixed rankings of economies by the ri
 
 [Python](src/) · [Formal proofs and log](formal/) · [Figures](figures/) · [Tables](results/) · [Data](data/) · [Documentation](docs/)
 
-The [supplement](supplement.zip) holds 28 additional CSVs, four vector figures, the standalone packaging metadata and a separate optional workflow example. The five visible tables include the schedules and their inputs. The default replay restores missing CSVs automatically. For the full tables alone, run `python3 src/restore_tables.py`. It checks the archived CSV hashes and preserves existing files. Keep the supplement intact when uploading or cloning. No workflow is activated by this edition. Before running individual modules or the tests on a fresh copy, restore the supplementary tables. Before running individual modules or the tests on a fresh copy, restore the supplementary tables.
+The [supplement](supplement.zip) holds 28 additional CSVs, four vector figures, the standalone packaging metadata and a separate optional workflow example. The five visible tables include the schedules and their inputs. The default replay restores missing CSVs automatically. For the full tables alone, run `python3 src/restore_tables.py`. It checks the archived CSV hashes and preserves existing files. Keep the supplement intact when uploading or cloning. No workflow is activated by this edition. Before running individual modules or the tests on a fresh copy, restore the supplementary tables.
 
 ## Two research questions
 

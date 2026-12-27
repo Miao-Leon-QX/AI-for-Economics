@@ -1,5 +1,3 @@
-# AI-for-Economics
-AI-assisted research on economic forecasting, model evaluation, theorem generalizations and formal verification with Lean 4 and Python.
 # AI for Economics
 
 **Qixin Miao** · [ORCID](https://orcid.org/0009-0003-8664-632X) · [GitHub profile](https://github.com/Miao-Leon-QX) · [AI for Mathematics](https://github.com/Miao-Leon-QX/AI-for-Mathematics)

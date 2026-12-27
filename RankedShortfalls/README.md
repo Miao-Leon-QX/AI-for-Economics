@@ -44,7 +44,7 @@ git clone --branch v4.33.1 --depth 1 https://github.com/leanprover-community/mat
 python3 src/verify_lean.py --mathlib ../../mathlib4-v4.33.1 --replay
 ```
 
-The checker verifies the version and Mathlib commit `0df444a360eaa60ab8c11dca51a86af692955474`. It compiles the unmodified source with warnings treated as errors, queries 44 named theorems and optionally replays the compiled module with leanchecker from its imports. The axiom audit reported only `propext`, `Classical.choice` and `Quot.sound`. The project layout was rechecked with a fresh compilation, axiom audit and kernel replay using the pinned revision. The formal source and the audit output match the standalone edition. The project layout was rechecked with a fresh compilation, axiom audit and kernel replay using the pinned revision. The formal source and the audit output match the standalone edition. The local Lean check covers the mathematics. The Python implementation, reported data and interpretation are audited separately.
+The checker verifies the version and Mathlib commit `0df444a360eaa60ab8c11dca51a86af692955474`. It compiles the unmodified source with warnings treated as errors, queries 44 named theorems and optionally replays the compiled module with leanchecker from its imports. The axiom audit reported only `propext`, `Classical.choice` and `Quot.sound`. The project layout was rechecked with a fresh compilation, axiom audit and kernel replay using the pinned revision. The formal source and the audit output match the standalone edition. The local Lean check covers the mathematics. The Python implementation, reported data and interpretation are audited separately.
 
 | Formal result | Lean declarations in RankedShortfalls |
 |---|---|

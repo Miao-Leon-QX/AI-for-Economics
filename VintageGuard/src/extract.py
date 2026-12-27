@@ -18,9 +18,23 @@ def fetch(src, directory):
     if not file.exists():
         print("Fetching", file.name, flush=True)
         tmp = file.with_suffix(".part")
-        with urllib.request.urlopen(src["url"], timeout=240) as r, tmp.open("wb") as f:
-            while chunk := r.read(1 << 20):
-                f.write(chunk)
+        # The legacy World Bank URL can return HTTP 403 to urllib. Try the
+        # direct public endpoint with curl, then verify the original digest.
+        url = src["url"]
+        done = False
+        if url.startswith("https://databank.worldbank.org/data/download/archive/"):
+            import subprocess
+            import shutil
+            url = "https://databankfiles.worldbank.org/public/ddpext_download/archive/" + file.name
+            tool = shutil.which("curl")
+            if tool is not None:
+                result = subprocess.run([tool, "-q", "-fsSL", "--proto", "=https",
+                                         "--max-time", "300", "--output", str(tmp), url])
+                done = result.returncode == 0
+        if not done:
+            with urllib.request.urlopen(url, timeout=240) as r, tmp.open("wb") as f:
+                while chunk := r.read(1 << 20):
+                    f.write(chunk)
         if digest(tmp) != src["sha256"]:
             raise ValueError(f"Changed or incomplete upstream archive {tmp.name}. Inspect before reuse.")
         tmp.replace(file)
