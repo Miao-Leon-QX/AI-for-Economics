@@ -1,2 +1,41 @@
 # AI-for-Economics
 AI-assisted research on economic forecasting, model evaluation, theorem generalizations and formal verification with Lean 4 and Python.
+# AI for Economics
+
+**Qixin Miao** · [ORCID](https://orcid.org/0009-0003-8664-632X) · [GitHub profile](https://github.com/Miao-Leon-QX) · [AI for Mathematics](https://github.com/Miao-Leon-QX/AI-for-Mathematics)
+
+This repository collects research on economic measurement and forecast evaluation. Each study combines a mathematical question with a reproducible Python analysis and a separate account of the statements proved in Lean 4.
+
+## Projects
+
+| Project | Contribution | Research question | Materials |
+| --- | --- | --- | --- |
+| [Vintage Guard](VintageGuard/) | `Forecast evaluation` | Which GDP revisions must become visible together to preserve the comparison of two fixed rankings? | [Code](VintageGuard/src/) · [Lean](VintageGuard/formal/) · [Figures](VintageGuard/figures/) · [Note](VintageGuard/docs/VintageGuard.pdf) |
+| [Ranked Shortfalls](RankedShortfalls/) | `Partial identification` | How large can the shortfalls of several income groups be at the same time, given only their ordered means? | [Code](RankedShortfalls/src/) · [Lean](RankedShortfalls/formal/) · [Figures](RankedShortfalls/figures/) · [Note](RankedShortfalls/docs/RankedShortfalls.pdf) |
+
+## Selected findings
+
+**Vintage Guard.** A model can lead at both releases and trail during a partial update. In the 2020 GDP-per-worker case, five [optimal schedules](VintageGuard/results/peak/worker_frontier.csv) show how larger batches reduce the number of rows requiring coordination. The analysis holds forecasts fixed.
+
+**Ranked Shortfalls.** Three separate upper bounds need not be attainable by a single population. For equally spaced quintile means the largest common fraction is $2-\sqrt{2}$. The median over 729 World Bank economy-year records is 55.88%. See the [distribution](RankedShortfalls/figures/joint_fraction.png) and [certificates](RankedShortfalls/results/).
+
+## Reproducing the results
+
+For an offline numerical check, start at the repository root with Python 3.12 and run the following commands. The first check restores archived tables locally. Neither study requires an external data download for these checks.
+
+```sh
+python3 VintageGuard/src/reproduce.py --check
+python3 RankedShortfalls/src/study.py
+python3 RankedShortfalls/src/verify_certificates.py
+```
+
+| Study | Lean environment | Formal record | Empirical sources |
+| --- | --- | --- | --- |
+| Vintage Guard | 4.19.0 with Std | [88 declarations](VintageGuard/formal/lean.txt) | [World Bank and UN](VintageGuard/docs/DATA.md) |
+| Ranked Shortfalls | 4.33.1 with Mathlib v4.33.1 | [44 theorem audits](RankedShortfalls/formal/lean.txt) | [World Bank and Engel](RankedShortfalls/data/README.md) |
+
+Run formal checks from the individual study directories using their own toolchains. The formal results concern the stated assumptions and encoded certificates. Data processing and empirical interpretations require separate checks.
+
+## Citation and reuse
+
+Cite the study and version used. Each project has its own citation file and data documentation. [Vintage Guard](VintageGuard/LICENSE) includes an MIT license for its original software and documentation. Check the individual projects and data sources for applicable terms. OpenAI Codex assisted with the derivations, code, formalization and documentation.
