@@ -14,7 +14,7 @@ This repository collects research on economic measurement and forecast evaluatio
 
 ## Selected findings
 
-**Vintage Guard.** A model can lead at both releases and trail during a partial update. In the 2020 GDP-per-worker case, five [optimal schedules](VintageGuard/results/peak/worker_frontier.csv) show how larger batches reduce the number of rows requiring coordination. The analysis holds forecasts fixed.
+**Vintage Guard.** A model can lead in both complete releases yet fall behind during a partial update. In the 2020 GDP-per-worker example, each batch contains at most three rows. Raising the permitted number of three-row batches from one to five reduces the minimum number of rows requiring coordination from 27 to 23. See the [five optimal schedules](VintageGuard/results/peak/worker_frontier.csv).
 
 **Ranked Shortfalls.** Three separate upper bounds need not be attainable by a single population. For equally spaced quintile means the largest common fraction is $2-\sqrt{2}$. The median over 729 World Bank economy-year records is 55.88%. See the [distribution](RankedShortfalls/figures/joint_fraction.png) and [certificates](RankedShortfalls/results/).
 
