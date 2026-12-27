@@ -1,6 +1,7 @@
 # AI for Economics
 
 **Qixin Miao** · [ORCID](https://orcid.org/0009-0003-8664-632X) · [GitHub profile](https://github.com/Miao-Leon-QX) · [AI for Mathematics](https://github.com/Miao-Leon-QX/AI-for-Mathematics)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25690472.svg)](https://doi.org/10.5281/zenodo.25690472)
 
 This repository collects research on economic measurement and forecast evaluation. Each study combines a mathematical question with a reproducible Python analysis and a separate account of the statements proved in Lean 4.
 
