@@ -1,0 +1,192 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,microtype,graphicx,booktabs,fancyhdr}
+\usepackage[margin=24mm,top=25mm,bottom=25mm,headheight=16pt]{geometry}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{15344A}
+\definecolor{accent}{HTML}{007C77}
+\definecolor{rust}{HTML}{A04720}
+\definecolor{quiet}{HTML}{506778}
+\definecolor{wash}{HTML}{EBF5F4}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Qixin Miao},pdftitle={Three Groups Suffice for the Sharp Bill-Protection Reserve}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\bfseries\color{ink} AI FOR ECONOMICS\quad / \quad RESEARCH NOTE 03}
+\fancyhead[R]{\small\sffamily\color{accent} QIXIN MIAO}
+\fancyfoot[L]{\small\sffamily\color{quiet} Bill protection \quad / \quad Working paper \quad / \quad Version 1.0.0}
+\fancyfoot[R]{\sffamily\bfseries\color{accent}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{1em}
+\newcommand{\topic}[2]{\noindent{\sffamily\bfseries\color{accent}#1}\par\vspace{-1mm}{\raggedright\LARGE\sffamily\bfseries\color{ink}#2\par}\vspace{1mm}}
+\newcommand{\hd}[1]{\par\vspace{2mm}{\large\sffamily\bfseries\color{ink}#1}\par\nopagebreak}
+\newcommand{\boxtext}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\colorbox{wash}{\parbox{\dimexpr\linewidth-18pt\relax}{\color{ink}#1}}\par\endgroup}
+\newcommand{\sm}[1]{{\small\color{quiet}#1\par}}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\Bp}{B_{\mathcal P}}
+\begin{document}
+\color{ink}
+{\sffamily\bfseries\color{accent} PUBLIC ECONOMICS \quad / \quad ROBUST BUDGETING \quad / \quad 1 JANUARY 2027\par}
+\vspace{2mm}
+{\fontsize{26}{30}\selectfont\sffamily\bfseries Three groups suffice for the sharp\\bill-protection reserve\par}
+{\large Qixin Miao}\quad \href{https://orcid.org/0009-0003-8664-632X}{ORCID 0009-0003-8664-632X}
+\par
+A regulator can observe the sum of capped incremental charges in each period but may lack permission to link individual accounts across periods. A supplier promises to compensate each account for its net increase after a specified offset. How much detail must the supplier report for a regulator to recover the tight worst-case budget?
+
+\boxtext{\textbf{Main finding.} If all accounts share a cap within each period, three additive groups preserve the sharp reserve for any fixed schedule of account offsets. Some instances require all three. If the groups must be consecutive in time, every period can be necessary.}
+
+The result concerns a specific reporting rule. The data holder pools actual periods and reports the total debit and the sum of per-account caps in each group. The auditor applies the same conservative budget calculation to the shorter table. The grouping may depend on period totals and on the policy. Counting groups would have little meaning if the supplier could simply send its own estimate of the reserve.
+
+\hd{A revenue-neutral example}
+Three accounts each receive an offset of three units. Each of three periods permits up to two units per account. Aggregate debits are 0, 3 and 6. They sum to the offsets, yet a feasible assignment still requires one unit of compensation. Combining the first two periods increases the sharp reserve to two. Combining all three raises it to three.
+
+\includegraphics[width=\linewidth]{../figures/example.png}
+\sm{Figure 1. Rows represent accounts. Each column is a period or a reported group. Cells show a feasible allocation that maximizes compensation under the reported information. The orange entries give positive credits after the offset.}
+
+\hd{Why the distinction matters}
+Aggregation allows the auditor to contemplate reallocations that were infeasible period by period. That extra uncertainty can have a budget cost. In a counterfactual based on 370 electricity accounts, three groups preserve a reserve of EUR 153,695.20. Matching it with consecutive blocks requires 140. The reserve exceeds the credit computed from the linked panel. It is a guarantee against unknown assignments.
+
+\newpage
+\topic{01 \quad MODEL}{A budget from unlinked period totals}
+Each of $n\ge1$ accounts has a known offset, ordered as $0\le a_1\le\cdots\le a_n$. Period $t$ has a nonnegative account cap $c_t$ and a reported total $q_t\in[0,nc_t]$. Account exposure $x_{it}$ satisfies
+\[
+ 0\le x_{it}\le c_t,\qquad \sum_{i=1}^n x_{it}=q_t .
+\]
+There are no other restrictions on the array. In particular, no annual account totals, serial restrictions or account-specific caps are imposed. An account receives a positive credit if its cumulative exposure exceeds its offset. Define
+\[
+ B=\max_x \sum_{i=1}^n\left(\sum_t x_{it}-a_i\right)_+,\quad
+ A(k)=\sum_{i=1}^k a_i,\quad F(k)=\sum_t\min(q_t,kc_t).
+\]
+Write $S(k)=F(k)-A(k)$ for $k\in\{0,\ldots,n\}$. The empty prefix gives $S(0)=0$. The argument applies to nonnegative real amounts. The Lean development uses integer ticks, which also cover finite rational inputs by common scaling.
+
+\boxtext{\textbf{Proposition 1.} The sharp reserve is $B=\max_{0\le k\le n}S(k)$. A single allocation attaining the bound fills accounts in increasing order of offsets in every period.}
+\textit{Proof.} Let $k$ be the number of accounts with positive credits. Their combined exposure in period $t$ is at most $\min(q_t,kc_t)$, and their offsets total at least $A(k)$. This bounds the payment by $S(k)$. Conversely, set $x_{it}=\min\{c_t,(q_t-(i-1)c_t)_+\}$. The cap assumption ensures feasibility. For every $k$, this allocation assigns $F(k)$ to the first $k$ accounts. Summing positive parts over all accounts dominates the signed net total for any prefix. Taking the best prefix gives equality. \hfill$\square$
+
+\hd{The reporting restriction}
+A report is a partition $\PP$ of the periods. It replaces each group $G$ with the pair $Q_G=\sum_{t\in G} q_t$ and $C_G=\sum_{t\in G} c_t$. Denote the resulting quantities by $F_{\PP},S_{\PP},\Bp$. The auditor uses only these pairs, the number of accounts and the offsets. It imposes the pooled caps and totals without inferring additional constraints from the grouping procedure.
+
+For every $k$, $\sum_{t\in G}\min(q_t,kc_t)\le\min(Q_G,kC_G)$. Hence $\Bp\ge B$. Further pooling can only raise the reserve weakly. A report is \emph{exact} when $\Bp=B$. Its allocations need not reproduce the original feasible set. A zero-cap row can be discarded since its total must be zero.
+
+\sm{Formal counterparts include \texttt{peel}, \texttt{attainable}, \texttt{exact\_formula} and \texttt{grouped\_relax}. The common ordering is feasible because the cap in each period is the same for every account.}
+
+\newpage
+\topic{02 \quad MAIN THEOREM}{Two adjacent cuts suffice}
+Define $H(k)=\sum_{t:q_t>k c_t} c_t$, the cap mass strictly above cut $k$. Let
+\[
+ j=\max\left(\{0\}\cup\{k\in\{1,\ldots,n\}: H(k)>a_k\}\right).
+\]
+Since $H(n)=0$, $j<n$. The strict convention resolves equality. If $j>0$ then $H(j)>a_j$, and $H(j+1)\le a_{j+1}$ in all cases.
+
+\boxtext{\textbf{Theorem 2.} Pool all periods into the following three groups, dropping empty groups. The resulting report preserves $B$ exactly.
+\[
+ \underbrace{q_t\le j c_t}_{\mathrm{low}}\qquad
+ \underbrace{j c_t<q_t\le(j+1)c_t}_{\mathrm{middle}}\qquad
+ \underbrace{(j+1)c_t<q_t}_{\mathrm{high}} .
+\]}
+\textit{Proof.} Call this report $\PP$. At cut $j$ a low group contributes its debit and the other two groups contribute their caps multiplied by $j$. At $j+1$ the middle group switches to its debit. Thus $F_\PP$ coincides with $F$ at both cuts. Bounding each minimum by the same branch it takes at the cut gives, for any integer $k$,
+\begin{align*}
+ F_\PP(k)&\le F(j)+(k-j)H(j),\\
+ F_\PP(k)&\le F(j+1)+(k-j-1)H(j+1).
+\end{align*}
+For $k\le j$, the offsets removed from $A(j)$ sum to at most $(j-k)H(j)$. Subtract $A(k)$ from the first line to get $S_\PP(k)\le S(j)$. For $k\ge j+1$, every offset beyond the first $j+1$ is at least $H(j+1)$. The second line gives $S_\PP(k)\le S(j+1)$. There is no integer strictly between the two cuts. Consequently
+\[
+ B\le B_\PP\le\max\{S(j),S(j+1)\}\le B .
+\]
+All inequalities are equalities. \hfill$\square$
+
+\hd{Why two groups can fail}
+In Figure 1, $S(0),\ldots,S(3)$ equal $0,1,1,0$. Any partition into two nonempty groups must merge a pair. Merging periods with totals $(0,3)$ or $(3,6)$ yields a reserve of two. Merging $(0,6)$ yields three. Thus the uniform upper bound of three is sharp, even with equal offsets and a balanced pre-protection budget.
+
+\sm{The threshold uses aggregate quantities alone. With known caps the sender can compute it by a monotone search. Integer ticks require only multiplication and comparison. Lean proves \texttt{three\_totals}, \texttt{toy\_max} and \texttt{two\_fail}. Its release retains zero rows as padding.}
+
+\newpage
+\topic{03 \quad ORDER AND INFORMATION}{Why chronological reports can be expensive}
+Fix any maximizing integer $k$. For a group $G$, put $D_t=q_t-kc_t$. The contribution of that group to $F_\PP(k)-F(k)$ is
+\[
+ \min\left\{\sum_{t\in G}(D_t)_+,\ \sum_{t\in G}(-D_t)_+\right\}.
+\]
+This follows by subtracting the sum of individual minima from the minimum of the two sums. A group that contains periods strictly on both sides of the cut raises the reserve. Thus every exact partition must respect every active cut.
+
+\boxtext{\textbf{Theorem 3.} No fixed number of consecutive reporting blocks works uniformly. For any positive integer $r$, there is a balanced contract with two accounts and $2r$ periods for which every exact chronological report has $2r$ nonempty blocks.}
+\textit{Proof.} Give each account offset $r$. Alternate totals $0,2$ with cap one. Each account must receive exactly $r$ units, so $B=0$. Cut one attains the maximum. Every block of length at least two crosses that cut. By the strict increase just proved, no such block is allowed. Two nonconsecutive groups suffice by separating the two types of period. \hfill$\square$
+
+\hd{Finding the shortest chronological report}
+Suppose $0<k<n$ and $q_t\ne kc_t$ for every period. Split the series into maximal runs of like sign at $k$. A block cannot cross a run boundary. Within runs, equality holds at $k$. The increments of $S_\PP$ are nonincreasing, since each minimum has decreasing increments and offsets are ordered. Therefore the report is exact precisely when
+\[
+ F_\PP(h)-F(h)\le B-S(h)\qquad (h=k-1,\ k+1).
+\]
+Only the low runs can spend the slack at $k-1$, and only the high runs at $k+1$. The two segmentation problems separate.
+
+For a fixed side and its neighboring cut $h$, label a period with either 0 or 1. These labels incur losses $(q_t-hc_t)_+$ and $(hc_t-q_t)_+$ respectively. The smaller total loss among the two constant labels on a block equals its pooling error. Any segmentation can therefore be labelled with that error. Conversely, joining consecutive equal labels within each run cannot increase the loss. A dynamic program stores the smallest loss by last label and number of within-run switches, resetting the label for free at each mandatory boundary. Choose the fewest switches meeting the slack on each side and add the number of runs.
+
+\sm{Lean proves the crossing obstruction, alternating family, concavity and neighbor test. The segmentation algorithm is verified numerically against a separate interval recurrence and finite enumeration. It is restricted to a strictly separated interior cut.}
+
+\newpage
+\topic{04 \quad EXTENSION}{A common report for several policies}
+Agencies may wish to compare a menu of offset schedules before deciding how to compensate customers. Hold the period totals, common caps and account roster fixed. Each policy may specify its own nonnegative offsets. For the purpose of its individual worst case each schedule can be ordered separately.
+
+\boxtext{\textbf{Proposition 4.} For $m\ge1$ schedules, at most $2m+1$ additive groups suffice to recover the separate sharp reserves in one report. The bound is sharp over unrestricted account counts.}
+\textit{Upper bound.} Each schedule contributes the two boundaries $j,j+1$ of Theorem 2. Partition the ratios $q_t/c_t$ by all distinct boundaries, placing ties in the lower interval and discarding zero caps. There are at most $2m+1$ groups. This partition refines every single-policy partition, so each reserve lies between its full-table value and its exact three-group value. \hfill$\square$
+
+\textit{Lower bound.} Take $n=3m$ accounts and $2m+1$ periods indexed by $i=0,\ldots,2m$. Set $c_i=2$ and $q_i=3i$. For $s=0,\ldots,m-1$, give every account offset $a^{(s)}=4m-4s-1$. For $j=3s+1$,
+\[
+ F(j+1)-F(j) = 1+2(2m-2s-1)=a^{(s)} .
+\]
+The unit term comes from period $2s+1$, whose ratio is $j+1/2$. Higher periods contribute two and lower periods contribute zero. Concavity makes both $j$ and $j+1$ maximizers for this policy. Every two consecutive ratios in the ordered list $0,1.5,3,\ldots,3m$ have one of these active cuts strictly between them. Merging any two distinct periods therefore violates exactness for some schedule. \hfill$\square$
+
+\hd{What the menu result identifies}
+The report recovers each separate maximum. The maximizing account assignments may differ across policies when their offset rankings differ. Nothing here establishes that one assignment attains all the maxima jointly, or that switching policies leaves demand unchanged.
+
+\hd{Scope of the extension}
+This proposition has an analytic proof here. The Lean file verifies the single-policy theorem, the refinement implication and the active-cut obstruction. The construction and counting argument for arbitrary $m$ are outside the formal proof. The numerical audit checks the lower-bound family for $m=1,\ldots,12$.
+
+\sm{The result compares reports that pool existing periods. If the sender may instead create synthetic rows, quote a scalar budget directly or reveal additional constraints, the minimum report size is a different problem.}
+
+\newpage
+\topic{05 \quad APPLICATION}{A counterfactual with 370 electricity accounts}
+Use the 2014 portion of Trindade's UCI data [1]. Keep 16 quarter-hour labels per day in $(17{:}00,21{:}00]$, giving 5,840 periods. Convert kW to Wh by multiplying by 250 and round half up to an integer before clipping. For each account charge EUR 0.10 per kWh up to a specified cap in each selected interval. Return the resulting annual debit equally across all 370 accounts before paying positive net increases. This is a hypothetical fixed-load policy. Neither the price nor the caps are estimated from observed tariff choices.
+
+\begin{center}\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+Cap & Linked panel & Full reserve & Three groups & One group & Contiguous\\
+(kWh) & (EUR) & (EUR) & (EUR) & (EUR) & minimum\\
+\midrule
+1&4,925.23&5,072.82&5,072.82&5,326.70&28\\
+5&43,693.34&47,060.33&47,060.33&48,879.29&58\\
+10&135,045.37&153,695.20&153,695.20&159,103.66&140\\
+25&618,297.00&768,983.21&768,983.21&803,253.37&338\\
+\bottomrule
+\end{tabular}
+\end{center}
+\sm{Table 1. The linked column applies the proposed rule to the observed account assignments. All other monetary columns maximize over assignments consistent with the respective aggregate reports. Each ceiling is per account per quarter-hour.}
+\includegraphics[width=\linewidth]{../figures/panel.png}
+\sm{Figure 2. A. Local exposure scores near the maximizing cut for the 10 kWh policy. B. Exact unrestricted and contiguous group counts.}
+At 10 kWh the algorithm selects $j=331$. The three bands contain 375, 131 and 5,334 periods. The maximizing cut is 332. Because no row ties there, any exact binary report would have to separate the two strict sides. That split still gives EUR 153,809.34. The analogous test fails for every cap in the table. Thus three nonempty groups are necessary in all four cases.
+
+For the same 10 kWh policy, there are 134 mandatory runs. The low side requires six extra cuts, the high side none. With only five extra cuts or fewer, the best low-side loss is 115,742,290 ticks, above the allowed 110,019,679. Six attain 106,536,320. One euro equals 3,700,000 ticks. None of these comparisons uses rounded euro amounts.
+
+\newpage
+\topic{06 \quad INTERPRETATION}{What the evidence supports}
+\hd{Economic use}
+A regulator examining a capped surcharge and a lump-sum return can ask for three pairs of aggregates and reconstruct a tight conservative budget. The original interval totals must still exist at the reporting institution. With a fixed contract, more granular reporting can be unnecessary for this particular decision. The result gives no guarantee of privacy against inference, compliance with a data protection rule or auditability of deliberately false totals.
+
+The valuation is conditional on realized aggregate debits. It does not forecast aggregate demand, estimate behavioral elasticities or cover signed time-varying price differences without a separate reduction. Adding customer-specific caps, persistent load restrictions or known account energy budgets can invalidate the attaining construction. The value of reduced reporting should also be weighed against the cost of inspecting the raw totals.
+
+\hd{Related results and priority}
+Bill protection during changes in time-of-use rates is an existing policy instrument [2]. Kale, Apte and Gosavi [3] optimize tariffs subject to protection constraints. Wogrin [4] studies optimization-aware time aggregation. Song and Luedtke [5] develop adaptive partitions for stochastic programs. Henrion and R\"omisch [6] study problem-specific scenario reduction, including a newsvendor example. With common offsets, the objective here is itself a discrete newsvendor-type objective after rescaling by cap mass.
+
+The proposed contribution is the sharp count for additive reports under account-level uncertainty, its separation from consecutive reporting, and the budget test at two neighboring integer cuts. These claims are deliberately narrow. The search documented in \texttt{PRIOR\_ART.md} found related methods but no identical combined result. It cannot establish priority.
+
+\hd{References and verification}
+\begingroup\small\setlength{\parskip}{4pt}
+[1] Trindade, A. (2015). \href{https://doi.org/10.24432/C58C86}{ElectricityLoadDiagrams20112014}. UCI Machine Learning Repository. CC BY 4.0. The project supplies derived aggregates only.\par
+[2] Valley Clean Energy Alliance (2022). \href{https://valleycleanenergy.org/wp-content/uploads/Item-17-Bill-Protection-in-the-Time-of-Use-Transition-3-10-22.pdf}{Bill Protection in the Time-of-Use Transition}. Staff report, 10 March.\par
+[3] Kale, A., Apte, M. and Gosavi, C. (2026). \href{https://arxiv.org/abs/2608.12688}{Stochastic Mixed-Integer Optimization of Dynamic Electricity Tariffs with Consumer Protection}. Preprint.\par
+[4] Wogrin, S. (2023). \href{https://doi.org/10.1109/TSG.2023.3242467}{Time Series Aggregation for Optimization: One-Size-Fits-All?} IEEE Transactions on Smart Grid 14, 2489--2492.\par
+[5] Song, Y. and Luedtke, J. (2015). \href{https://doi.org/10.1137/140967337}{An Adaptive Partition-Based Approach for Solving Two-Stage Stochastic Programs with Fixed Recourse}. SIAM Journal on Optimization.\par
+[6] Henrion, R. and R\"omisch, W. \href{https://doi.org/10.1007/s10107-018-1337-6}{Problem-based optimal scenario generation and reduction in stochastic programming}. Mathematical Programming.\par
+\endgroup
+\sm{Lean 4.19.0 checks 45 named theorems, including the reserve for the three supplied 10 kWh rows. Source extraction and numerical optimization are separate Python checks. OpenAI Codex assisted with derivations, formalization, computation and writing.}
+\end{document}

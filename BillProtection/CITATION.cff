@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite this project and its specific version. Cite the underlying UCI data separately."
+title: "Three Groups Suffice for the Sharp Bill-Protection Reserve"
+version: "1.0.0"
+authors:
+  - family-names: Miao
+    given-names: Qixin
+    orcid: "https://orcid.org/0009-0003-8664-632X"
+repository-code: "https://github.com/Miao-Leon-QX/AI-for-Economics"
+keywords:
+  - tariff reform
+  - partial identification
+  - bill protection
+  - time series aggregation
+  - Lean 4
+  - Python
+abstract: >-
+  An exact reporting rule for the worst-case cost of account-level bill
+  protection. Three groups suffice when periods can be pooled freely.
+  Consecutive aggregation can require every period.

@@ -1,0 +1,24 @@
+Python 3.12.16
+$ python3 -B src/study.py
+summary.csv 8820a8e9a3236811b46dd44cef76f097b4673637e591b88b9f2bdc07a586e881 verified
+reports.csv 5fae8b0e34d1c341ca7fd50a670e5fb0d6532430808db9bd03237d7e05ebe393 verified
+curves.csv f6d6b038f2df49964fe732bdac387514bb42268a81bbd8b7abac05462599f404 verified
+$ python3 -B src/audit.py
+Explicit allocation checks: 15495
+Binary labelled assignments: [3, 2, 3, 2, 2, 3, 2, 3]
+Alternating examples checked: 1..24 repetitions
+Sharp menu family checked: 1..12 policies
+$ python3 -B src/calendar_dp.py
+Minimum segmentation versus exhaustive optimum: 583 instances
+1000 Wh: 28 contiguous blocks
+5000 Wh: 58 contiguous blocks
+10000 Wh: 140 contiguous blocks
+25000 Wh: 338 contiguous blocks
+$ python3 -B src/verify.py
+1000 Wh: interval recurrence confirms 28 blocks
+5000 Wh: interval recurrence confirms 58 blocks
+10000 Wh: interval recurrence confirms 140 blocks
+25000 Wh: interval recurrence confirms 338 blocks
+Source file extraction from the published UCI ZIP
+periods.csv 58168e2b5ea3a5f4c88e78393724d68c397ab24759e14983a0f799dbacd13972 OK
+benchmark.csv bf946e80cd27bf5f7e0bd1ec8f8c68d156c70349e15e072f00926f37da129712 OK
